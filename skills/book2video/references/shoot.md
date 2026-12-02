@@ -20,7 +20,13 @@ that one frame shows, and nothing else:
   him and to the left, small and out of focus", not just "the target".
 - Never mention someone to say they're not there ("the Sheriff is not in this shot" puts the Sheriff in the shot).
   Leave them out of the words and out of the references.
-- Read every prompt once more as the model would: every noun is an instruction to draw it.
+- Give direction, not just positions. "Archers left, target middle, Sheriff right" lines everyone up facing the
+  lens: the target ends up beside the archers, facing us, and pointing goes at the camera. Say where the camera
+  stands and looks ("from behind the shooting line, looking down the range"), which way each person faces, where
+  any aim, point or throw goes ("jabs his finger to the left at the stranger"), and how far things are ("small
+  at the far end of the field").
+- Read every prompt once more as the model would: every noun is an instruction to draw it, and anything without
+  a stated direction faces the camera.
 
 ## References: only what's visible
 
@@ -58,9 +64,11 @@ Build the prompt from these parts, in this order:
 - **style**: the bible `style`.
 
 Example, the same archer twice:
-- Wide (in_frame: stranger, Gilbert, Sheriff; refs: those three + range plate + townsfolk): "Wide shot of the range:
-  the stranger and Gilbert at the shooting mark on the left, the straw target far away in the middle, the Sheriff
-  seated on his ribboned dais on the right, the crowd behind the railing."
+- Wide (in_frame: stranger, Gilbert, Sheriff; refs: those three + range plate + townsfolk): "Wide shot from
+  behind and beside the shooting line, looking down the range: in the left foreground the stranger and Gilbert
+  stand at the mark, half turned away from us, facing the straw target, small at the far end of the field. On
+  the right the Sheriff sits side-on to us on his ribboned dais, turned toward the archers. The crowd lines the
+  railing along the far side of the field."
 - Close-up (in_frame: stranger; refs: stranger + townsfolk): "Close-up, new angle: the stranger draws the string
   to his cheek, aims with his one eye, holds, looses; slow push-in on his face. Behind him, out of focus: the
   castle wall and the hushed crowd." No target, no Sheriff, no Gilbert.
