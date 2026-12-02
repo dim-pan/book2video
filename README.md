@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <b>Turn any book (public domain) into a film with your agent.</b><br>
-  Reads it, picks the scenes that matter, casts the characters once, and shoots them with the same faces and voices in every shot.
+  <b>Turn any book<sup>*</sup> into a film with your agent.</b><br>
+  Reads it, picks the scenes that matter, casts the characters once, and shoots them with the same faces and voices in every shot.<br>
+  <sub>* public-domain books (see <a href="#books">Books</a>)</sub>
 </p>
 
 <p align="center">
@@ -17,6 +18,7 @@
 <p align="center">
   <a href="AGENTS.md">For agents</a> ·
   <a href="#install">Install</a> ·
+  <a href="#books">Books</a> ·
   <a href="#models">Models</a> ·
   <a href="#styles">Styles</a> ·
   <a href="#cost">Cost</a>
@@ -37,6 +39,13 @@ Claude Code: `/plugin install book2video --marketplace dim-pan/book2video`
 
 Needs `ffmpeg` and a fal API key (`FAL_KEY`). Then ask your agent: *"Turn The Odyssey into a 10 minute film."*
 
+## Books
+
+Any public-domain book: in the US, anything published in 1930 or earlier, and for translations the translation
+must be that old too (Samuel Butler's Homer, Lionel Giles' Sun Tzu). Your agent pulls the full text from
+[Project Gutenberg](https://www.gutenberg.org) and the film uses the author's own words. So far: The Odyssey, The
+Iliad, Moby-Dick, Frankenstein, Robin Hood and The Art of War.
+
 ## Models
 
 <img src=".github/assets/fal.svg" alt="fal" width="18" align="center"> All on [fal](https://fal.ai):
@@ -56,7 +65,6 @@ oil painting, or describe your own.
 
 Your agent quotes three tiers before generating anything and never goes past the budget you pick.
 A 10-minute summary is about $40 at 480p, $65 at 768p, $125 at 1080p. Films up to ~30 minutes, budget allowing.
-Public-domain books get the author's own words.
 
 ## How it works
 
