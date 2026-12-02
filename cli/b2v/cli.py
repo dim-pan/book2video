@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from . import cut, fal, ingest, run
-from .media import contact, last_frame
+from .media import cut_times, last_frame, probe, sheet
 from .project import H3_PER_S, Project
 
 TIERS = {"low": "480P", "standard": "768P", "high": "1080P"}
@@ -90,7 +90,17 @@ def cmd_frames(a):
     if a.last:
         out["last"] = str(last_frame(clip, p.path(a.last)))
     if a.strip:
-        out["strip"] = str(contact(clip, p.path(a.strip), n=a.n))
+        dur = probe(clip)["duration"]
+        times = [float(x) for x in a.at.split(",")] if a.at else []
+        cuts = cut_times(clip) if a.cuts else []
+        if a.cuts:
+            out["cuts"] = cuts
+            times += [0.05] + [t for c in cuts for t in (c - 0.1, c + 0.05)] + [dur - 0.1]
+        if not times:
+            times = [dur * (i + 0.5) / a.n for i in range(a.n)]
+        refs = [p.path(r) for r in a.with_refs.split(",")] if a.with_refs else []
+        out["sheet"] = str(sheet(clip, p.path(a.strip), sorted(set(round(t, 3) for t in times)), refs))
+        out["times"] = sorted(set(round(t, 3) for t in times))
     _out(out or {"error": "give --last and/or --strip"})
 
 
@@ -151,8 +161,11 @@ def main(argv=None):
     s = sub.add_parser("frames", help="grab the last frame and/or a frame strip from a clip")
     s.add_argument("clip")
     s.add_argument("--last")
-    s.add_argument("--strip")
-    s.add_argument("--n", type=int, default=4)
+    s.add_argument("--strip", help="write a contact sheet here")
+    s.add_argument("--n", type=int, default=4, help="evenly spaced frames (when no --at/--cuts)")
+    s.add_argument("--at", help="comma-separated seconds to grab, e.g. 0.5,2.1,4")
+    s.add_argument("--cuts", action="store_true", help="grab the first/last frame and both sides of every internal cut")
+    s.add_argument("--with", dest="with_refs", help="comma-separated reference images to put first on the sheet")
     s.set_defaults(fn=cmd_frames)
 
     s = sub.add_parser("cut", help="join clips into out/film.mp4 with narration, captions and chapters")

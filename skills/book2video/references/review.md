@@ -6,11 +6,17 @@ The model's own `retention_analysis` (in `clips/<id>.mp4.json`) is written befor
 ## Per shot
 
 ```bash
-b2v frames clips/s01_02.mp4 --strip frames/s01_02.jpg          # 4 frames across the clip
+# the review sheet: the cast's references first, then the first frame, both sides of every cut the model made
+# inside the clip, and the last frame
+b2v frames clips/s01_02.mp4 --strip frames/s01_02.jpg --cuts --with refs/odysseus.png,refs/penelope.png
+b2v frames clips/s01_02.mp4 --strip frames/s01_02_moment.jpg --at 2.4,2.8   # zoom in on a moment you doubt
+b2v frames clips/s01_01.mp4 --last frames/s01_01_last.jpg                    # to compare with the next shot's start
 b2v run fal-ai/whisper --args '{"audio_url": "@clips/s01_02.mp4", "task": "transcribe", "language": "en", "chunk_level": "segment"}' --save clips/s01_02.transcript.json
 ```
 
-Open the strip and the references of that scene's cast. Check:
+Open the sheet: references and frames are side by side, so compare faces, hair and costume colours directly.
+The frames around each internal cut are where things break (a reset, a swapped costume, someone who shouldn't
+be there). Screenshot more moments with `--at` whenever something looks off. Check:
 - **Identity**: each lead has the reference's face, hair and costume colours.
 - **Presence**: nobody from `absent` appears; nobody appears where the book says they're gone or elsewhere.
 - **Crowd**: background people match the extras group, not the leads.
