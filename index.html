@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robin Hood · book2video</title>
+<meta name="description" content="Howard Pyle's The Merry Adventures of Robin Hood, the whole book in 11 minutes, made with book2video.">
+<meta property="og:title" content="Robin Hood, the whole book in 11 minutes">
+<meta property="og:image" content="https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg">
+<style>
+  :root { --bg:#0f0d0a; --panel:#1a1712; --ink:#f3ecdf; --muted:#b5aa97; --accent:#d9a441; --line:#2e2920; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:1120px; margin:0 auto; padding:28px 16px 64px; }
+  header p { margin:0; color:var(--accent); letter-spacing:.14em; text-transform:uppercase; font-size:12px; font-weight:600; }
+  h1 { font:600 clamp(28px,5vw,46px)/1.1 Georgia, "Times New Roman", serif; margin:6px 0 4px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  video { width:100%; aspect-ratio:16/9; background:#000; border-radius:10px; display:block; box-shadow:0 20px 60px rgba(0,0,0,.5); }
+  h2 { font:600 20px Georgia, serif; margin:36px 0 12px; }
+  .chapters { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:8px; padding:0; margin:0; list-style:none; }
+  .chapters button { width:100%; text-align:left; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font:inherit; cursor:pointer; display:flex; gap:10px; }
+  .chapters button:hover, .chapters button.on { border-color:var(--accent); }
+  .chapters time { color:var(--accent); font-variant-numeric:tabular-nums; min-width:44px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:8px 0; border-bottom:1px solid var(--line); }
+  td:last-child { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; padding-left:12px; }
+  tr.total td { font-weight:700; border-bottom:none; }
+  .note { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+  footer { margin-top:40px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p>Made with book2video</p>
+    <h1>The Merry Adventures of Robin Hood</h1>
+    <p class="sub" style="color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;font-size:16px">Howard Pyle, 1883 · the whole book in 11 minutes 31 seconds · 74 shots · 480p draft</p>
+  </header>
+
+  <video id="film" controls playsinline preload="metadata"
+         poster="https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg"
+         src="https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4"></video>
+
+  <h2>Chapters</h2>
+  <ul class="chapters" id="chapters"></ul>
+
+  <h2>What it cost</h2>
+  <table>
+    <tr><td>Video shots, MiniMax H3 Max at 480p (68 kept + 24 retakes)</td><td>$42.15</td></tr>
+    <tr><td>Character and location references, FLUX 3</td><td>$1.70</td></tr>
+    <tr><td>Voices and narration, ElevenLabs v4</td><td>$1.02</td></tr>
+    <tr><td>Transcripts for review, Whisper</td><td>$0.49</td></tr>
+    <tr class="total"><td>Total</td><td>$45.36</td></tr>
+  </table>
+  <p class="note">Six shots were reused from an earlier 1080p pilot (about $7.50 more). The same script shot again with no retakes: about $38 at 480p, $115 at 1080p.</p>
+
+  <footer>
+    Script, bible and cost breakdown: <a href="https://github.com/dim-pan/book2video/tree/main/examples/robin-hood">examples/robin-hood</a> ·
+    <a href="https://github.com/dim-pan/book2video">book2video on GitHub</a> ·
+    <a href="https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4">Download the mp4</a>
+  </footer>
+</main>
+<script>
+  const chapters = [["00:00","Sherwood Forest, long ago"],["00:59","The merry band"],["01:16","The log bridge"],
+    ["02:05","The Sheriff's warrant"],["02:35","The golden arrow"],["03:25","Will Stutely rescued"],
+    ["04:01","Robin Hood turns butcher"],["05:19","The band grows"],["06:13","Friar Tuck"],["07:34","Righting wrongs"],
+    ["08:23","More adventures"],["09:00","King Richard comes to Sherwood"],["10:13","The last arrow"]];
+  const film = document.getElementById("film"), list = document.getElementById("chapters");
+  const secs = t => { const [m, s] = t.split(":").map(Number); return m * 60 + s; };
+  const buttons = chapters.map(([t, name]) => {
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.innerHTML = `<time>${t}</time><span></span>`; b.querySelector("span").textContent = name;
+    b.onclick = () => { film.currentTime = secs(t); film.play(); };
+    li.appendChild(b); list.appendChild(li); return b;
+  });
+  film.addEventListener("timeupdate", () => {
+    let k = 0; chapters.forEach(([t], i) => { if (film.currentTime >= secs(t)) k = i; });
+    buttons.forEach((b, i) => b.classList.toggle("on", i === k));
+  });
+</script>
+</body>
+</html>
