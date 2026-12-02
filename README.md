@@ -58,8 +58,16 @@ Iliad, Moby-Dick, Frankenstein, Robin Hood and The Art of War.
 
 ## Styles
 
-Photoreal and 3D animated (both tested), 2D animated, anime, cartoon, storybook watercolour, stop-motion, graphic novel or
-oil painting, or describe your own.
+Pick a look per film, or describe your own. The same Robin Hood moment in each preset (FLUX 3 references;
+photoreal and 3D animated are tested end to end as video):
+
+<table>
+<tr><td align="center" width="33%"><img src=".github/assets/style-photoreal.jpg" alt="Photoreal"><br><sub><b>Photoreal</b> (tested)</sub></td><td align="center" width="33%"><img src=".github/assets/style-3d-animated.jpg" alt="3D animated"><br><sub><b>3D animated</b> (tested)</sub></td><td align="center" width="33%"><img src=".github/assets/style-2d-animated.jpg" alt="2D animated"><br><sub><b>2D animated</b></sub></td></tr>
+<tr><td align="center" width="33%"><img src=".github/assets/style-anime.jpg" alt="Anime"><br><sub><b>Anime</b></sub></td><td align="center" width="33%"><img src=".github/assets/style-cartoon.jpg" alt="Cartoon"><br><sub><b>Cartoon</b></sub></td><td align="center" width="33%"><img src=".github/assets/style-storybook.jpg" alt="Storybook"><br><sub><b>Storybook</b></sub></td></tr>
+<tr><td align="center" width="33%"><img src=".github/assets/style-stop-motion.jpg" alt="Stop-motion"><br><sub><b>Stop-motion</b></sub></td><td align="center" width="33%"><img src=".github/assets/style-graphic-novel.jpg" alt="Graphic novel"><br><sub><b>Graphic novel</b></sub></td><td align="center" width="33%"><img src=".github/assets/style-oil-painting.jpg" alt="Oil painting"><br><sub><b>Oil painting</b></sub></td></tr>
+</table>
+
+Presets and their exact prompts: [styles.md](skills/book2video/references/styles.md).
 
 ## Cost
 
