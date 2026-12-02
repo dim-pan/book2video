@@ -47,13 +47,12 @@ Read the reference for each stage before doing it.
 
 ## Rules
 
-- **Text.** Public domain: use the author's own words, quote exactly from `source.txt`. In copyright: write all
-  dialogue and narration yourself, quote at most a famous short line, and tell the user the film is a derivative
-  work for private use.
+- **Text.** Public domain: use the author's own words, quoted exactly from `source.txt`. Not public domain: tell
+  the user, then do what they choose.
 - **Money.** Every paid call goes through `b2v run`, which refuses to pass the budget. If it refuses, tell the user
   spent + needed vs budget and ask before `b2v quote --budget N`. Report spend at every ⛔.
 - **Consistency comes from references, not words.** Describe each character once in the bible; in shots, name
   them and point at their reference image.
-- **Don't invent the book.** If you're unsure a scene happens, leave it out or ask.
+- **Say when you're unsure** a scene really happens in the book, and let the user decide.
 - **Parallel work.** If you can run sub-agents, give each a batch of chapters (census) or scenes (review);
   otherwise work through them in order.

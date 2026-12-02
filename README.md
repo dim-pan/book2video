@@ -49,14 +49,14 @@ Needs `ffmpeg` and a fal API key (`FAL_KEY`). Then ask your agent: *"Turn The Od
 
 ## Styles
 
-Photoreal (tested), 3D animated, 2D animated, anime, cartoon, storybook watercolour, stop-motion, graphic novel or
-oil painting, or describe your own. One look per film, applied to every reference and every shot.
+Photoreal and 3D animated (both tested), 2D animated, anime, cartoon, storybook watercolour, stop-motion, graphic novel or
+oil painting, or describe your own.
 
 ## Cost
 
 Your agent quotes three tiers before generating anything and never goes past the budget you pick.
 A 10-minute summary is about $40 at 480p, $65 at 768p, $125 at 1080p. Films up to ~30 minutes, budget allowing.
-Public-domain books get the author's own words; anything else is adapted in the agent's own words, for private use.
+Public-domain books get the author's own words.
 
 ## How it works
 
