@@ -73,5 +73,35 @@ For each shot write:
 - `narration`: narrator text for shots where nobody on screen speaks. A shot is narration or dialogue, not both.
   No "..." (ElevenLabs pauses for seconds) and nothing violent in wording (it's filtered too).
 - `absent`: cast who must NOT appear. The model puts every referenced character in every shot unless told.
-- `chain: true`: open on the previous shot's last frame (continuous action). Never chain into a shot whose
-  `absent` list contains someone visible at the end of the previous shot.
+- **Continuity is the default.** Every shot after the first in a scene opens on the previous shot's last frame,
+  so the scene plays as one continuous piece (same positions, light, props). Without it, each shot restarts from
+  the references and the cut jumps (a character back on the log after falling in the water).
+- `cut: true`: the only way to break that, for a deliberate jump: a time skip, a new place, or when someone in
+  the previous last frame must be `absent` now. Use it rarely; a new scene is usually the better break.
+
+## 6. Continuity and logic (the pass that matters most)
+
+A film breaks the moment a shot contradicts the one before. Before shooting, write the scene as one continuous
+piece of action, then read the whole script top to bottom as a viewer.
+
+**Track the state of every scene.** Before each shot, know and write down:
+- who is in frame and where (left/right, on the log/in the water, standing/sitting);
+- what each is holding, wearing, carrying (and what was dropped, broken, thrown);
+- their condition: wet, wounded, disguised, exhausted, angry;
+- light, weather and time of day.
+
+**Each shot starts where the last one ended.** Open every `action` from that state ("Continuing from the last
+shot: Robin on the left, Little John on the right, both on the log, staves raised"), say what changes, and end
+on the state the next shot needs. Nobody resets (a character back on the log after falling in the water), nobody
+teleports, props don't appear or vanish, wet stays wet.
+
+**Keep screen direction.** If Robin is on the left and Little John on the right, they stay there for the whole
+scene unless the action moves them, and moving characters keep moving the same way across cuts.
+
+**Make the story make sense across scenes.** Who is alive, gone, captured or disguised; costume changes only with
+a reason; time moves forward; every scene's opening follows from the last scene's ending (or a narrator bridge
+explains the jump).
+
+**The model cuts inside a clip.** H3 makes its own edits within one shot, and a cut can reset positions. When a
+shot must stay continuous, say "one continuous shot, no cuts" in the action; when it may cut, say what each cut
+shows.

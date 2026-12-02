@@ -33,7 +33,6 @@
         {
           "id": "s01_03",
           "duration": 7,
-          "chain": true,
           "action": "Sun Tzu turns to the great war drum and strikes it twice. The women do not move. The elder and the younger favourite consort glance at each other and burst into giggles behind their wide sleeves, and the laughter spreads through the ranks. Handheld medium shot.",
           "absent": [
             "king_helu"
@@ -42,7 +41,6 @@
         {
           "id": "s01_04",
           "duration": 8,
-          "chain": true,
           "speakers": [
             "sun_tzu"
           ],
@@ -60,7 +58,6 @@
         {
           "id": "s01_06",
           "duration": 9,
-          "chain": true,
           "speakers": [
             "sun_tzu"
           ],
@@ -77,13 +74,15 @@
             "king_helu"
           ],
           "action": "On the pavilion terrace King Helu of Wu rises from his seat in alarm and calls out: \"We are satisfied that our general can handle troops! Spare these two. Without them our food will lose its savour.\" Medium shot, the courtyard far below him.",
-          "dialogue": "We are satisfied that our general can handle troops! Spare these two. Without them our food will lose its savour."
+          "dialogue": "We are satisfied that our general can handle troops! Spare these two. Without them our food will lose its savour.",
+          "cut": true
         },
         {
           "id": "s01_08",
           "duration": 8,
           "narration": "Sun Tzu replied that a general in the field is not bound by every command of his sovereign. The two favourites were led away, and the next in line took their places.",
-          "action": "Two palace guards lead the elder and the younger favourite consort away across the courtyard, their silk robes trailing in the dust. The ranks of palace women stand frozen. Sun Tzu watches without expression. Wide shot, no violence shown."
+          "action": "Two palace guards lead the elder and the younger favourite consort away across the courtyard, their silk robes trailing in the dust. The ranks of palace women stand frozen. Sun Tzu watches without expression. Wide shot, no violence shown.",
+          "cut": true
         },
         {
           "id": "s01_09",
@@ -99,7 +98,8 @@
           "id": "s01_10",
           "duration": 7,
           "narration": "Clear orders, obeyed exactly. With that lesson, Sun Tzu became general of Wu.",
-          "action": "On the terrace King Helu of Wu sits down slowly, shaken, watching the silent perfect ranks. Sun Tzu turns and bows to him from the courtyard. Slow push-in on the king."
+          "action": "On the terrace King Helu of Wu sits down slowly, shaken, watching the silent perfect ranks. Sun Tzu turns and bows to him from the courtyard. Slow push-in on the king.",
+          "cut": true
         }
       ]
     }

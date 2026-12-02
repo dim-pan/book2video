@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Turn any book into a film with your agent.</b><br>
+  <b>Turn any book (public domain) into a film with your agent.</b><br>
   Reads it, picks the scenes that matter, casts the characters once, and shoots them with the same faces and voices in every shot.
 </p>
 

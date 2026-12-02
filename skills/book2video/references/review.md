@@ -17,12 +17,19 @@ Open the strip and the references of that scene's cast. Check:
 - **Action**: the frames show the `action`, nothing broken (extra limbs, melted props, two shields), nothing
   anachronistic, impacts that look physical rather than floaty.
 - **Dialogue**: the transcript matches the quoted words (small drift is fine; no invented lines in silent shots).
+- **Continuity**: the first frame matches the previous shot's last frame; characters keep their side of the frame
+  and their state (wet, wounded, holding the bow); nothing resets inside the clip's own cuts.
+- **Sense**: watch the scene's strips in order as a viewer. Does each shot follow from the one before? Would a
+  stranger understand what happened? Anything that wouldn't happen in the book or in the world gets fixed.
 
 ## Fixing
 
 - **Wrong action, invented dialogue, wrong people in frame**: fix the shot's `action` / `absent` in the script,
   bump the seed, re-run that job. The old clip is kept as `.take1.mp4`.
-- **A chained shot after a reshoot**: it opens on the old last frame; reshoot it too, or unchain it.
+- **Reshooting a shot inside a scene**: every later shot of that scene opened on the old last frame, so reshoot
+  them too, in order, or the cut after the reshoot jumps.
+- **Continuity check**: compare each shot's first frame with the previous shot's last frame
+  (`b2v frames <clip> --last ...`); they should match. A jump means the shot wasn't chained.
 - **Only a face drifted, motion is good** (clip ≥ 5 s): re-cast the faces keeping motion and sound:
 
 ```json

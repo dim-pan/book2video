@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -86,20 +87,28 @@ MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp
         ".mp3": "audio/mpeg", ".wav": "audio/wav", ".mp4": "video/mp4", ".mov": "video/quicktime"}
 
 
+_UPLOAD_LOCK = threading.Lock()
+
+
 def upload(path: Path, cache_dir: Path) -> str:
-    """Upload a local file to fal storage and return its URL (cached by file content)."""
+    """Upload a local file to fal storage and return its URL (cached by file content).
+
+    One lock for the whole lookup-upload-record: parallel jobs share references, and a racy index re-uploads
+    the same file under a new URL, which changes every cache key that uses it.
+    """
     cache_dir.mkdir(parents=True, exist_ok=True)
     index = cache_dir / "uploads.json"
-    seen = json.loads(index.read_text()) if index.exists() else {}
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    if digest in seen:
-        return seen[digest]
-    mime = MIME.get(path.suffix.lower(), "application/octet-stream")
-    init = _req(STORAGE, {"content_type": mime, "file_name": path.name})
-    put = urllib.request.Request(init["upload_url"], data=path.read_bytes(), method="PUT")
-    put.add_header("Content-Type", mime)
-    with urllib.request.urlopen(put, timeout=300):
-        pass
-    seen[digest] = init["file_url"]
-    index.write_text(json.dumps(seen, indent=2))
-    return init["file_url"]
+    with _UPLOAD_LOCK:
+        seen = json.loads(index.read_text()) if index.exists() else {}
+        if digest in seen:
+            return seen[digest]
+        mime = MIME.get(path.suffix.lower(), "application/octet-stream")
+        init = _req(STORAGE, {"content_type": mime, "file_name": path.name})
+        put = urllib.request.Request(init["upload_url"], data=path.read_bytes(), method="PUT")
+        put.add_header("Content-Type", mime)
+        with urllib.request.urlopen(put, timeout=300):
+            pass
+        seen[digest] = init["file_url"]
+        index.write_text(json.dumps(seen, indent=2))
+        return init["file_url"]

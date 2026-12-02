@@ -57,10 +57,10 @@
    "shots": [
      {"id": "s01_01", "duration": 7, "absent": ["odysseus"],
       "action": "The suitors jeer at the old beggar on the threshold. Penelope lays the great bow on the table. Slow push-in."},
-     {"id": "s01_02", "duration": 8, "chain": true, "speakers": ["odysseus"], "absent": ["penelope"],
+     {"id": "s01_02", "duration": 8, "speakers": ["odysseus"],
       "dialogue": "Dogs, did you think that I should not come back from Troy?",
       "action": "The beggar tears off his rags and is Odysseus, bow drawn: \"Dogs, did you think that I should not come back from Troy?\" Low-angle push-in."},
-     {"id": "s01_03", "duration": 8, "narration": "Narrator text, exact author's words.", "action": "..."}
+     {"id": "s01_03", "duration": 8, "cut": true, "absent": ["penelope"], "narration": "Later that night. Exact author's words.", "action": "..."}
    ]}
 ]}
 ```
@@ -71,6 +71,7 @@ every shot of the scene. Cast + 1 location + extras ≤ 9 images.
 ## Jobs (b2v run --batch jobs/s01.jsonl)
 
 One JSON object per line: `{"endpoint": "...", "args": {...}, "save": "clips/s01_02.mp4", "seq": "s01"}`.
-Same `seq` runs in order (needed for `@last:` chaining); different seqs run in parallel. Args can use
+Use the scene id as `seq`: a scene's shots run in order (each opens on the last frame of the one before),
+scenes run in parallel. Args can use
 `"@refs/odysseus.png"` (uploads a local file) and `"@last:clips/s01_01.mp4"` (uploads that clip's last frame).
 Saving over an existing file keeps the old one as `<name>.take1.mp4`.
