@@ -55,18 +55,18 @@
   {"id": "s01", "title": "The bow", "location": "great_hall", "cast": ["odysseus_beggar", "penelope", "odysseus"],
    "extras": ["suitors"],
    "shots": [
-     {"id": "s01_01", "duration": 7, "absent": ["odysseus"],
+     {"id": "s01_01", "duration": 7, "in_frame": ["odysseus_beggar", "penelope", "suitors"],
       "action": "The suitors jeer at the old beggar on the threshold. Penelope lays the great bow on the table. Slow push-in."},
-     {"id": "s01_02", "duration": 8, "speakers": ["odysseus"],
+     {"id": "s01_02", "duration": 8, "in_frame": ["odysseus", "suitors"], "speakers": ["odysseus"],
       "dialogue": "Dogs, did you think that I should not come back from Troy?",
       "action": "The beggar tears off his rags and is Odysseus, bow drawn: \"Dogs, did you think that I should not come back from Troy?\" Low-angle push-in."},
-     {"id": "s01_03", "duration": 8, "cut": true, "absent": ["penelope"], "narration": "Later that night. Exact author's words.", "action": "..."}
+     {"id": "s01_03", "duration": 8, "cut": true, "in_frame": ["penelope"], "narration": "Later that night. Exact author's words.", "action": "..."}
    ]}
 ]}
 ```
 
-Scene `cast`: everyone who appears anywhere in the scene, in a fixed order; that order is the reference order in
-every shot of the scene. Cast + 1 location + extras ≤ 9 images.
+Scene `cast`/`extras`: everyone who appears anywhere in the scene (for your continuity notes). Shot `in_frame`:
+who this shot shows; only their references go in that shot's job. At most 9 images per shot.
 
 ## Jobs (b2v run --batch jobs/s01.jsonl)
 

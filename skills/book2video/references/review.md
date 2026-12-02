@@ -18,7 +18,8 @@ Open the sheet: references and frames are side by side, so compare faces, hair a
 The frames around each internal cut are where things break (a reset, a swapped costume, someone who shouldn't
 be there). Screenshot more moments with `--at` whenever something looks off. Check:
 - **Identity**: each lead has the reference's face, hair and costume colours.
-- **Presence**: nobody from `absent` appears; nobody appears where the book says they're gone or elsewhere.
+- **Presence**: only the shot's `in_frame` appear; no extra objects or people the prompt didn't ask for; nobody
+  appears where the book says they're gone or elsewhere. Anything extra means the prompt or references named it: fix the wording.
 - **Crowd**: background people match the extras group, not the leads.
 - **Action**: the frames show the `action`, nothing broken (extra limbs, melted props, two shields), nothing
   anachronistic, impacts that look physical rather than floaty.
@@ -32,7 +33,7 @@ be there). Screenshot more moments with `--at` whenever something looks off. Che
 
 ## Fixing
 
-- **Wrong action, invented dialogue, wrong people in frame**: fix the shot's `action` / `absent` in the script,
+- **Wrong action, invented dialogue, wrong people in frame**: fix the shot's `action` / `in_frame` in the script,
   bump the seed, re-run that job. The old clip is kept as `.take1.mp4`.
 - **Reshooting a shot inside a scene**: every later shot of that scene opened on the old last frame, so reshoot
   them too, in order, or the cut after the reshoot jumps.

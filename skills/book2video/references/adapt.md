@@ -72,7 +72,8 @@ For each shot write:
 - `dialogue`: the exact spoken words (used for captions), `speakers`: who talks (max 3).
 - `narration`: narrator text for shots where nobody on screen speaks. A shot is narration or dialogue, not both.
   No "..." (ElevenLabs pauses for seconds) and nothing violent in wording (it's filtered too).
-- `absent`: cast who must NOT appear. The model puts every referenced character in every shot unless told.
+- `in_frame`: exactly who and which crowd the camera sees in this shot. Their references go in, nobody else's;
+  the model draws everyone it gets a reference for and everything the prompt names (see shoot.md).
 - **Chain when the camera carries on the same action.** A shot that continues the previous one from the same
   setup (a fight, a chase, a fall, a walk) opens on the previous shot's last frame. Tested: fights and falls are
   far more convincing chained.
