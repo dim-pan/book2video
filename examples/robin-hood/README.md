@@ -3,7 +3,7 @@
 The whole book in 11 minutes 31 seconds: 74 shots in 13 chapters, at 480p. This is the working draft (the
 1080p pass is still to do).
 
-[![Watch the film](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/poster.jpg)](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)
+[![Watch the film](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg)](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)
 
 **[Watch / download the film (mp4)](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)**
 
