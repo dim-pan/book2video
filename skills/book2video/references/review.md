@@ -31,6 +31,14 @@ be there). Screenshot more moments with `--at` whenever something looks off. Che
 - **Sense**: watch the scene's strips in order as a viewer. Does each shot follow from the one before? Would a
   stranger understand what happened? Anything that wouldn't happen in the book or in the world gets fixed.
 
+- **Light and place**: the time of day and setting match the shot before (a night scene stays night, an
+  interior stays inside).
+- **The right mouth**: in dialogue shots, the person moving their lips is the one the line belongs to.
+- **Invented speech under narration**: transcribe narrated and silent shots too; bury chatter with `clip_volume`.
+
+Several reviewers can split the scenes between them (sub-agents), each writing pass/fail with a concrete
+prompt fix per failure.
+
 ## Fixing
 
 - **Wrong action, invented dialogue, wrong people in frame**: fix the shot's `action` / `in_frame` in the script,

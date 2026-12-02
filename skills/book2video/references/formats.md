@@ -60,7 +60,7 @@
      {"id": "s01_02", "duration": 8, "in_frame": ["odysseus", "suitors"], "speakers": ["odysseus"],
       "dialogue": "Dogs, did you think that I should not come back from Troy?",
       "action": "The beggar tears off his rags and is Odysseus, bow drawn: \"Dogs, did you think that I should not come back from Troy?\" Low-angle push-in."},
-     {"id": "s01_03", "duration": 8, "cut": true, "in_frame": ["penelope"], "narration": "Later that night. Exact author's words.", "action": "..."}
+     {"id": "s01_03", "duration": 8, "cut": true, "in_frame": ["penelope"], "narration": "That night, plain modern English: who, why, what is at stake.", "action": "..."}
    ]}
 ]}
 ```

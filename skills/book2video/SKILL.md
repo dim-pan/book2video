@@ -47,8 +47,8 @@ Read the reference for each stage before doing it.
 
 ## Rules
 
-- **Text.** Public domain: use the author's own words, quoted exactly from `source.txt`. Not public domain: tell
-  the user, then do what they choose.
+- **Text.** Characters speak the author's own words, quoted exactly from `source.txt` (public domain; otherwise
+  tell the user and do what they choose). The narrator speaks plain modern English (adapt.md).
 - **Money.** Every paid call goes through `b2v run`, which refuses to pass the budget. If it refuses, tell the user
   spent + needed vs budget and ask before `b2v quote --budget N`. Report spend at every ⛔.
 - **Continuity and logic come first.** Continuous action chains from the previous shot's last frame; a new angle

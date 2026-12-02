@@ -16,6 +16,8 @@ references). Render the references in the same style as the shots: mixing them m
 | **graphic-novel** | Graphic novel in motion: heavy black ink, cross-hatching, limited palette with one accent colour, dramatic chiaroscuro and comic framing. | Plain white background, inked character model sheet. |
 | **oil-painting** | Moving oil painting: thick visible brushstrokes, rich classical palette, painterly light like old master paintings. | Plain dark umber painted background, classical portrait study. |
 
-Photoreal and 3D animated are tested end to end; tell the user when they pick an untested preset. The user can
+The `style` is the look only (medium, lens, grain, colour). Never put time of day, weather, light or a setting
+in it ("summer daylight, dappled forest light" turned night feasts and church interiors into sunny woods); each
+shot states its own. Photoreal and 3D animated are tested end to end; tell the user when they pick an untested preset. The user can
 also name any look they want (a studio, an artist, a film, their own description): use their words. If identity
 drifts between shots in a stylised look, add "in the exact art style of the references" to the role line.

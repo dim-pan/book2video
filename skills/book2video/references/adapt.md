@@ -25,10 +25,39 @@ Runtime = `runtime_min` x 60 s.
 1. Keep every spine scene (inciting incident, turns, climax, ending).
 2. Give each thesis bullet its strongest scene. Between two that make the same point, prefer more dialogue and
    action: they play better.
-3. Book order. Bridge gaps with one or two narrator sentences (author's words when public domain).
+3. Book order. Bridge gaps with one or two narrator sentences.
 4. Land it: the last scene shows the point plainly.
-5. Trim to the strongest exchanges until shot seconds fit. 10 min is roughly 5-8 scenes, 60-80 shots, narration
-   under a quarter of the runtime.
+5. Trim to the strongest exchanges until shot seconds fit.
+
+**The goal is the whole book, not highlights.** A viewer should come away knowing the full story and feeling they
+were in its world. Build the film from three layers:
+
+- **Performed scenes (~60%)**: the 5-7 moments that make the book, played out with dialogue and action and no
+  voice laid over them, except a narrator line to set the scene up and short lines that explain what the pictures
+  can't.
+- **Narrated montages (~30%)**: between scenes, 3-6 short shots (3-5 s each, `"montage": true` on the scene)
+  carrying the chapters you skipped, with the narrator telling what happened. Every chapter is at
+  least seen and named. Montage shots are silent images of that world (riders, the camp, a fight in a wide shot),
+  never a black card.
+- **Chapter cards and ambient sound**: place and time on cards; the world's own sound under everything.
+
+**The narrator speaks to today's viewer, in plain modern English.** Only the characters keep the book's voice
+("thou", "quoth"). Tested: narrating in the author's archaic prose left the viewer lost, because the quotes were
+mid-scene fragments ("As he drew nigh this bridge", "Then Robin took this sweet, pretty babe") that describe what
+is already on screen and never say who anyone is or why anything happens. So every narration line:
+
+- tells what the pictures can't: who this is, why they're doing it, what's at stake, what it leads to
+  ("The Sheriff set a trap: a contest for a golden arrow. Robin came anyway, in disguise."), never what we see;
+- names each character the first time they appear and says what they are to the hero ("Will Scarlet, Robin's
+  own cousin"); explains any dialogue the viewer needs to follow (the walnut stain before the stain joke);
+- marks time passing ("Years passed.", "Many years later") and gives cause and effect ("so", "but");
+- is a storyteller, not an explainer: past tense, no "in this chapter", no "the theme is".
+
+Test it: read only the narration and dialogue, in order, as someone who has never heard of the book. If they
+couldn't retell the story, rewrite. Keep wording mild (the voice filter flags violence: "shot back, and the man
+fell dead" and "cruel bounty hunter" were refused; "a quarrel ended in a death" passed).
+The viewer must always know who the hero is, what they're up against and how much time has passed. 10 min is
+roughly 6-7 performed scenes and 4-6 montages, 70-90 shots.
 
 A trailer or teaser (30-90 s) is different: 5-8 of the most famous, most visual moments, building to the one line
 everybody knows, with no plot bridging.
@@ -53,7 +82,10 @@ user's chosen preset in [styles.md](styles.md). What we learned the hard way:
 - **Creatures are characters** (a whale, a cyclops, a six-headed monster): give them a `look` written like a
   wildlife or creature-design photo ("photographed like a living animal, mouth closed"), no voice unless they talk.
 - **Same person in another state** (disguised, aged, wounded): a separate character with `derived_from` the
-  original and a `change`; its reference is an edit of the original's portrait so the face carries over.
+  original and a `change`; its reference is an edit of the original's portrait so the face carries over. When
+  time passes, age everyone who appears together (an old Robin next to a young Little John breaks the scene), and
+  when a shot shows a change of state (rags pulled off to show green underneath), give the end state its own
+  reference and put both in that shot.
 - **Voices**: each speaker gets a distinct ElevenLabs voice and a 5-6 s `sample` in character. Keep samples mild:
   the content filter rejects violence and insults ("I will eat your comrades", "you are a fool" were refused).
   Tested voice names: George, Brian, Daniel, Bill, Callum, Adam, Charlotte, Alice, Matilda, Lily, Rachel, Jessica,
@@ -70,7 +102,13 @@ For each shot write:
   blows with real impact, no slow motion, no posing, no dance-like moves". For impacts: "real-time, a hard thud,
   the shaft shudders" (otherwise you get slow-motion fluff).
 - `dialogue`: the exact spoken words (used for captions), `speakers`: who talks (max 3).
+  Every line must be a complete thought that makes sense on its own. The book often splits a speech with "quoth
+  he" or "said Robin": rejoin both halves ("I'll hold the best of you twenty marks" alone was meaningless; the
+  bet is that he will kill the best hart in the herd). Cut a line that sets up something you don't show ("Four
+  fixed prices have I" with no prices). If a line depends on a rule or a fact (a forfeit, a disguise), the
+  narration says it before the line, not after.
 - `narration`: narrator text for shots where nobody on screen speaks. A shot is narration or dialogue, not both.
+  At ~2.9 words a second a line may run on over the next silent shots, but must end before the next dialogue.
   No "..." (ElevenLabs pauses for seconds) and nothing violent in wording (it's filtered too).
 - `in_frame`: exactly who and which crowd the camera sees in this shot. Their references go in, nobody else's;
   the model draws everyone it gets a reference for and everything the prompt names (see shoot.md).

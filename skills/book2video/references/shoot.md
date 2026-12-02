@@ -25,6 +25,15 @@ that one frame shows, and nothing else:
   stands and looks ("from behind the shooting line, looking down the range"), which way each person faces, where
   any aim, point or throw goes ("jabs his finger to the left at the stranger"), and how far things are ("small
   at the far end of the field").
+- State the light, time of day and setting in every shot, even right after a shot that set them: a cut starts
+  fresh and the model falls back to sunny daylight outdoors ("at night under the great oak, orange firelight";
+  "indoors in the same small stone church, no trees, no sky").
+- When a shot's point is one action (a stag falls, a cat lifts the hem, a cowl comes off), say "one continuous
+  shot, no cuts" and say how it ends ("falls onto its side and lies still"). The model's own cuts drop people,
+  duplicate them and skip the payoff.
+- The speaker faces the camera; whoever's face we see may get the line. Tested: a jeer from a forester sitting
+  with his back to us came out of Robin's mouth, the only face in frame. Shoot the speaker from the front (Robin
+  as a blurred shoulder, back to us) and add "Only <speaker> speaks".
 - Read every prompt once more as the model would: every noun is an instruction to draw it, and anything without
   a stated direction faces the camera.
 
@@ -46,6 +55,7 @@ can change between shots.
 
 - `image_url: "@last:clips/<previous shot>.mp4"` only when the shot continues the same action from the same setup
   (no `cut`). A cut to a new angle starts fresh; its prompt carries the state instead.
+- Every shot needs at least one reference: a shot with nobody in it (a grave, a landscape) gets a location plate.
 - `reference_audio_urls` only when the shot has speakers (their voice samples, ≤ 15 s in total).
 - Seed: one per scene, +1 for each new take of a shot.
 - All shots of a scene share one `seq` so they run in order; scenes run in parallel.
