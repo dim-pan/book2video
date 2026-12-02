@@ -23,6 +23,8 @@ be there). Screenshot more moments with `--at` whenever something looks off. Che
 - **Action**: the frames show the `action`, nothing broken (extra limbs, melted props, two shields), nothing
   anachronistic, impacts that look physical rather than floaty.
 - **Dialogue**: the transcript matches the quoted words (small drift is fine; no invented lines in silent shots).
+- **Reference burn-in**: a reference image itself shows up as a shot (a character standing on the grey studio
+  backdrop). It usually sits right after an internal cut, so `--cuts` catches it. Reshoot with a new seed.
 - **Continuity**: the first frame matches the previous shot's last frame; characters keep their side of the frame
   and their state (wet, wounded, holding the bow); nothing resets inside the clip's own cuts.
 - **Sense**: watch the scene's strips in order as a viewer. Does each shot follow from the one before? Would a
