@@ -1,0 +1,107 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The palace drill",
+      "location": "drill_yard",
+      "cast": [
+        "sun_tzu",
+        "king_helu",
+        "consort_a",
+        "consort_b"
+      ],
+      "extras": [
+        "palace_women",
+        "palace_guards"
+      ],
+      "shots": [
+        {
+          "id": "s01_01",
+          "duration": 8,
+          "narration": "King Helu of Wu had read Sun Tzu's thirteen chapters. He wanted proof: could these methods make soldiers even of his palace women?",
+          "action": "Wide shot of the courtyard at midday. One hundred and eighty palace women shuffle into two loose companies holding bronze halberds, chatting. King Helu of Wu watches from the pavilion on the terrace. Sun Tzu walks slowly along the front of the ranks. Slow crane down."
+        },
+        {
+          "id": "s01_02",
+          "duration": 8,
+          "speakers": [
+            "sun_tzu"
+          ],
+          "action": "Medium shot. Sun Tzu stands before the two companies. The elder favourite consort leads the left company, the younger favourite consort the right. Sun Tzu raises one hand and says calmly: \"When I say 'Eyes front', you must look straight ahead. When I say 'Left turn', face your left hand.\" Slow push-in toward Sun Tzu.",
+          "dialogue": "When I say 'Eyes front', you must look straight ahead. When I say 'Left turn', face your left hand."
+        },
+        {
+          "id": "s01_03",
+          "duration": 7,
+          "chain": true,
+          "action": "Sun Tzu turns to the great war drum and strikes it twice. The women do not move. The elder and the younger favourite consort glance at each other and burst into giggles behind their wide sleeves, and the laughter spreads through the ranks. Handheld medium shot.",
+          "absent": [
+            "king_helu"
+          ]
+        },
+        {
+          "id": "s01_04",
+          "duration": 8,
+          "chain": true,
+          "speakers": [
+            "sun_tzu"
+          ],
+          "action": "Sun Tzu turns back to the ranks, unhurried, and says evenly: \"If words of command are not clear and distinct, if orders are not thoroughly understood, then the general is to blame.\" He explains the commands again with slow precise gestures. Close-up on his calm face.",
+          "dialogue": "If words of command are not clear and distinct, if orders are not thoroughly understood, then the general is to blame."
+        },
+        {
+          "id": "s01_05",
+          "duration": 7,
+          "action": "Sun Tzu strikes the war drum again, harder. The elder and the younger favourite consort laugh openly now, leaning on their halberds, and the whole company of palace women dissolves into laughter. Wide shot from behind Sun Tzu.",
+          "absent": [
+            "king_helu"
+          ]
+        },
+        {
+          "id": "s01_06",
+          "duration": 9,
+          "chain": true,
+          "speakers": [
+            "sun_tzu"
+          ],
+          "action": "Sun Tzu's face hardens. He says: \"If orders are clear and the soldiers nevertheless disobey, then it is the fault of their officers.\" He points at the elder and the younger favourite consort. Their laughter dies. Low-angle medium shot.",
+          "absent": [
+            "king_helu"
+          ],
+          "dialogue": "If orders are clear and the soldiers nevertheless disobey, then it is the fault of their officers."
+        },
+        {
+          "id": "s01_07",
+          "duration": 8,
+          "speakers": [
+            "king_helu"
+          ],
+          "action": "On the pavilion terrace King Helu of Wu rises from his seat in alarm and calls out: \"We are satisfied that our general can handle troops! Spare these two. Without them our food will lose its savour.\" Medium shot, the courtyard far below him.",
+          "dialogue": "We are satisfied that our general can handle troops! Spare these two. Without them our food will lose its savour."
+        },
+        {
+          "id": "s01_08",
+          "duration": 8,
+          "narration": "Sun Tzu replied that a general in the field is not bound by every command of his sovereign. The two favourites were led away, and the next in line took their places.",
+          "action": "Two palace guards lead the elder and the younger favourite consort away across the courtyard, their silk robes trailing in the dust. The ranks of palace women stand frozen. Sun Tzu watches without expression. Wide shot, no violence shown."
+        },
+        {
+          "id": "s01_09",
+          "duration": 8,
+          "action": "Sun Tzu strikes the drum once. The two companies of palace women turn left as one, then right, then advance and kneel in perfect silence, halberds level. Dust rises in the sun. Overhead wide shot.",
+          "absent": [
+            "king_helu",
+            "consort_a",
+            "consort_b"
+          ]
+        },
+        {
+          "id": "s01_10",
+          "duration": 7,
+          "narration": "Clear orders, obeyed exactly. With that lesson, Sun Tzu became general of Wu.",
+          "action": "On the terrace King Helu of Wu sits down slowly, shaken, watching the silent perfect ranks. Sun Tzu turns and bows to him from the courtyard. Slow push-in on the king."
+        }
+      ]
+    }
+  ]
+}

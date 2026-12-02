@@ -1,0 +1,72 @@
+{
+  "era": "Spring and Autumn period, c. 512 BC, the state of Wu in south-east China. Zhou-era clothing (shenyi robes, wide sleeves, cross collars), rammed-earth and timber architecture, bronze-age arms only. No later-dynasty costume, no iron armour.",
+  "style": "Cinematic historical epic, photoreal live-action film still, 35mm anamorphic lens, natural daylight, muted earth tones of ochre, slate and indigo with deep crimson accents, light atmospheric haze, fine film grain.",
+  "ref_backdrop": "Plain light-grey seamless studio backdrop, soft even key light, no props in the background, sharp focus, photoreal, full colour.",
+  "characters": [
+    {
+      "id": "sun_tzu",
+      "name": "Sun Tzu",
+      "tag": "a lean strategist about 45 in a plain dark indigo robe, grey-streaked goatee, black topknot",
+      "look": "Han Chinese man about 45 years old, lean and upright, angular face with high cheekbones, deep-set calm dark eyes, thin long black moustache and a short chin beard streaked with grey, black hair in a neat topknot held by a small plain black cloth crown. Wears a plain dark indigo hemp shenyi robe with a black border, cross collar and wide sleeves, a brown leather belt with a bronze belt hook. Holds a rolled bundle of bamboo slips tied with cord.",
+      "voice": {
+        "voice": "George",
+        "sample": "The art of war is of vital importance to the State. It is a matter of life and death, a road either to safety or to ruin.",
+        "stability": 0.6
+      }
+    },
+    {
+      "id": "king_helu",
+      "name": "King Helu of Wu",
+      "tag": "a heavy-set bearded king about 40 in black and crimson silk with a gilded bronze crown-cap",
+      "look": "Han Chinese man about 40 years old, broad-shouldered and heavy-set, strong square jaw, thick straight eyebrows, full neatly trimmed black beard, proud commanding expression. Wears layered black and deep crimson silk robes embroidered with gold cloud patterns, a tall gilded bronze crown-cap, jade pendants hanging from a wide black belt, a bronze sword in a lacquered scabbard at his hip.",
+      "voice": {
+        "voice": "Bill",
+        "sample": "I have read your thirteen chapters, sir. Now show me. Can your methods make soldiers even of my palace women?",
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "consort_a",
+      "name": "the elder favourite consort",
+      "tag": "a slender woman about 24 in rose-pink silk with a tall gold-pinned bun",
+      "look": "Han Chinese woman about 24 years old, slender, oval face, almond-shaped eyes, arched brows, small red-painted lips, proud slightly amused expression. Black hair in a tall elaborate bun held by long gold hairpins with dangling ornaments. Wears a pale rose-pink silk robe with a white inner collar and wide sleeves, a gold-embroidered sash, small jade drop earrings.",
+      "voice": {
+        "voice": "Charlotte",
+        "sample": "A drill? For us? The King must be in a playful mood today. Very well, show us where to stand.",
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "consort_b",
+      "name": "the younger favourite consort",
+      "tag": "a slim young woman of 22 in celadon-green silk with two looped side buns",
+      "look": "Adult Han Chinese woman, 22 years old, average height and slim, oval face with gentle features, bright eyes, straight brows, playful smile, light make-up with red lips. Black hair in two looped buns on either side of the head with green jade combs, a few loose strands framing the face. Wears a pale celadon-green silk robe with a cream inner collar, wide sleeves and a dark green sash.",
+      "voice": {
+        "voice": "Lily",
+        "sample": "Left, right, front, back! He says it so seriously. I can't keep a straight face, sister, I really can't.",
+        "stability": 0.45
+      }
+    }
+  ],
+  "extras": [
+    {
+      "id": "palace_women",
+      "name": "palace serving women",
+      "tag": "plain ochre and grey linen robes, plain low buns, varied ordinary faces",
+      "look": "plain undyed linen shenyi robe in ochre or ash grey with a narrow brown sash, hair in a simple low bun with no ornaments, no jewellery, plain unpainted face"
+    },
+    {
+      "id": "palace_guards",
+      "name": "Wu palace guards",
+      "tag": "lacquered brown leather armour, bronze ge halberds, black head wraps",
+      "look": "lacquered dark-brown leather lamellar armour over a black tunic, black cloth head wrap, bronze ge halberd, plain stern face"
+    }
+  ],
+  "locations": [
+    {
+      "id": "drill_yard",
+      "name": "the Wu palace drill courtyard",
+      "look": "A vast packed-earth courtyard inside the Wu palace. Rammed-earth walls topped with dark timber galleries and grey clay roof tiles, rows of red-lacquered pillars, tall crimson and black silk banners on poles. A large war drum on a wooden stand at one side. At the far end a raised stone terrace with a timber pavilion where the king watches. Bright midday sun, dust in the air."
+    }
+  ]
+}

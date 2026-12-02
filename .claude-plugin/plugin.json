@@ -1,0 +1,17 @@
+{
+  "name": "book2video",
+  "version": "0.2.0",
+  "description": "Turn any book into a film with consistent characters, with your agent and fal (FLUX 3, H3 Max, ElevenLabs v4).",
+  "author": {
+    "name": "dim-pan"
+  },
+  "repository": "https://github.com/dim-pan/book2video",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "books",
+    "fal",
+    "storytelling",
+    "consistent-characters"
+  ]
+}

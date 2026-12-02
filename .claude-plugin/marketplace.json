@@ -1,0 +1,16 @@
+{
+  "name": "book2video",
+  "owner": {
+    "name": "dim-pan"
+  },
+  "metadata": {
+    "description": "book2video: turn any book into a video with consistent characters, using Claude and fal."
+  },
+  "plugins": [
+    {
+      "name": "book2video",
+      "source": "./",
+      "description": "Turn any book into a video with consistent characters, using Claude and fal."
+    }
+  ]
+}

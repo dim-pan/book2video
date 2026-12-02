@@ -1,0 +1,19 @@
+# secrets
+.env*
+
+# generated media and caches
+projects/*/
+!examples/
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+.cache/
+__pycache__/
+.venv/
+.DS_Store
+
+
+# download sidecars written by b2v
+.*.src

@@ -1,0 +1,34 @@
+# Review: look at every shot
+
+The model's own `retention_analysis` (in `clips/<id>.mp4.json`) is written before generation and says
+"fully_preserved" even when faces drifted. Never use it as a verdict. Look.
+
+## Per shot
+
+```bash
+b2v frames clips/s01_02.mp4 --strip frames/s01_02.jpg          # 4 frames across the clip
+b2v run fal-ai/whisper --args '{"audio_url": "@clips/s01_02.mp4", "task": "transcribe", "language": "en", "chunk_level": "segment"}' --save clips/s01_02.transcript.json
+```
+
+Open the strip and the references of that scene's cast. Check:
+- **Identity**: each lead has the reference's face, hair and costume colours.
+- **Presence**: nobody from `absent` appears; nobody appears where the book says they're gone or elsewhere.
+- **Crowd**: background people match the extras group, not the leads.
+- **Action**: the frames show the `action`, nothing broken (extra limbs, melted props, two shields), nothing
+  anachronistic, impacts that look physical rather than floaty.
+- **Dialogue**: the transcript matches the quoted words (small drift is fine; no invented lines in silent shots).
+
+## Fixing
+
+- **Wrong action, invented dialogue, wrong people in frame**: fix the shot's `action` / `absent` in the script,
+  bump the seed, re-run that job. The old clip is kept as `.take1.mp4`.
+- **A chained shot after a reshoot**: it opens on the old last frame; reshoot it too, or unchain it.
+- **Only a face drifted, motion is good** (clip ≥ 5 s): re-cast the faces keeping motion and sound:
+
+```json
+{"endpoint": "minimax/h3-max/recast", "save": "clips/s01_02.mp4",
+ "args": {"video_url": "@clips/s01_02.mp4", "reference_image_urls": ["@refs/odysseus.png"], "resolution": "768P"}}
+```
+
+Stop when every shot passes or the redo allowance in the budget is used; then list what's still imperfect for
+the user instead of spending past the budget.

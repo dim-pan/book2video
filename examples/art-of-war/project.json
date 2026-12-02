@@ -1,0 +1,10 @@
+{
+  "title": "The Art of War",
+  "author": "Sun Tzu",
+  "mode": "summary",
+  "runtime_min": 10,
+  "resolution": "768P",
+  "budget_usd": null,
+  "source": {"gutenberg_id": 132, "file": null},
+  "narrator": {"voice": "George", "stability": 0.6}
+}
