@@ -73,11 +73,13 @@ For each shot write:
 - `narration`: narrator text for shots where nobody on screen speaks. A shot is narration or dialogue, not both.
   No "..." (ElevenLabs pauses for seconds) and nothing violent in wording (it's filtered too).
 - `absent`: cast who must NOT appear. The model puts every referenced character in every shot unless told.
-- **Continuity is the default.** Every shot after the first in a scene opens on the previous shot's last frame,
-  so the scene plays as one continuous piece (same positions, light, props). Without it, each shot restarts from
-  the references and the cut jumps (a character back on the log after falling in the water).
-- `cut: true`: the only way to break that, for a deliberate jump: a time skip, a new place, or when someone in
-  the previous last frame must be `absent` now. Use it rarely; a new scene is usually the better break.
+- **Chain when the camera carries on the same action.** A shot that continues the previous one from the same
+  setup (a fight, a chase, a fall, a walk) opens on the previous shot's last frame. Tested: fights and falls are
+  far more convincing chained.
+- `cut: true` **when the edit changes the angle**: a close-up, a reverse, an insert (the arrow hitting the target),
+  a cutaway to someone watching. Chaining these forces the new shot to start from the old framing and kills the
+  close-up (tested: a chained "he draws his bow" stayed wide and static; cut, it was a tight push-in on his face).
+  Continuity across a cut comes from the state lines below, not the frame. Time skips and new places are cuts too.
 
 ## 6. Continuity and logic (the pass that matters most)
 

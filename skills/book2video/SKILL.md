@@ -51,8 +51,8 @@ Read the reference for each stage before doing it.
   the user, then do what they choose.
 - **Money.** Every paid call goes through `b2v run`, which refuses to pass the budget. If it refuses, tell the user
   spent + needed vs budget and ask before `b2v quote --budget N`. Report spend at every ⛔.
-- **Continuity and logic come first.** Shots in a scene chain from each other's last frames, every shot starts
-  from the state the last one ended in, and the story must make sense to a stranger (adapt.md section 6).
+- **Continuity and logic come first.** Continuous action chains from the previous shot's last frame; a new angle
+  is a cut that keeps the scene's state. Every shot starts from the state the last one ended in, and the story must make sense to a stranger (adapt.md section 6).
 - **Consistency comes from references, not words.** Describe each character once in the bible; in shots, name
   them and point at their reference image.
 - **Say when you're unsure** a scene really happens in the book, and let the user decide.

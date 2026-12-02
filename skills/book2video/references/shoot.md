@@ -22,9 +22,9 @@ Every shot of the scene uses the same list, so "Image 1" is always the same pers
    "prompt": "<ROLES> <ABSENT> <VOICES> <action> <SOUND> <style>"}}
 ```
 
-- `image_url`: `"@last:clips/<previous shot>.mp4"` for **every shot after the first in a scene**, unless the shot
-  has `cut: true`. All shots of a scene share one `seq` so they run in order (each needs the one before).
-  Scenes still run in parallel with each other.
+- `image_url`: `"@last:clips/<previous shot>.mp4"` for shots that continue the same action from the same setup;
+  leave it out for `cut: true` shots (new angle, close-up, insert, cutaway). All shots of a scene share one `seq`
+  so they run in order; scenes run in parallel. Put the camera direction early in `action` ("Close-up, new angle:").
 - `reference_audio_urls` only when the shot has speakers.
 - Seed: one per scene (any number), +1 for each new take of a shot.
 
