@@ -17,3 +17,6 @@ __pycache__/
 
 # download sidecars written by b2v
 .*.src
+
+# README images
+!.github/assets/*

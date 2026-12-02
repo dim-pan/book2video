@@ -40,7 +40,8 @@ Full mode: no selection; every passage in order, dialogue performed, other prose
 
 ## 4. Bible (`bible.json`)
 
-Every look is locked here once. See [formats.md](formats.md) for fields. What we learned the hard way:
+Every look is locked here once. See [formats.md](formats.md) for fields. `style` and `ref_backdrop` come from the
+user's chosen preset in [styles.md](styles.md). What we learned the hard way:
 
 - **Leads must look different from each other**: colour, silhouette, age, hair. Say "adult" and give an age for
   young characters, or the image model draws children ("petite, round soft face" produced a 10-year-old).

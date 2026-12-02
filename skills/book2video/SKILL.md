@@ -1,6 +1,6 @@
 ---
 name: book2video
-description: Turn a book into a film with consistent characters, using fal models (FLUX 3 for references, H3 Max reference-to-video for shots, ElevenLabs v4 for voices). Use when asked to make a video, film, trailer, teaser or "watchable audiobook" from a book, novel, play, epic or treatise, e.g. "turn The Odyssey into a 10 minute film", "make a 1 minute teaser of Moby-Dick".
+description: Turn a book into a film with consistent characters, in any style (photoreal, 3D animated, anime, cartoon, storybook...), using fal models (FLUX 3 for references, H3 Max reference-to-video for shots, ElevenLabs v4 for voices). Use when asked to make a video, film, trailer, teaser or "watchable audiobook" from a book, novel, play, epic or treatise, e.g. "turn The Odyssey into a 10 minute film", "make a 1 minute teaser of Moby-Dick".
 ---
 
 # book2video
@@ -29,7 +29,7 @@ Read the reference for each stage before doing it.
 |---|---|---|---|---|
 | 1 | Start | `b2v init <dir> --title ... --author ... [--gutenberg ID] [--runtime 10]` | init | |
 | 2 | Text | Public domain: `b2v ingest`. Otherwise work from what you know. | ingest | [adapt.md](references/adapt.md) |
-| 3 | Adapt | Write `thesis.md`, `bible.json`, `script.json` | | [adapt.md](references/adapt.md), [formats.md](references/formats.md) |
+| 3 | Adapt | Ask the style (photoreal, 3D animated, anime, cartoon...), write `thesis.md`, `bible.json`, `script.json` | | [adapt.md](references/adapt.md), [styles.md](references/styles.md), [formats.md](references/formats.md) |
 | 4 | Cast | Render references and voice samples, look at every one | run | [cast.md](references/cast.md) |
 | 5 | ⛔ Approve | Show the user the cast, voices, thesis and scene list | | |
 | 6 | ⛔ Quote | `b2v quote`, show the three tiers, ask which; `b2v quote --set <tier>` | quote | |

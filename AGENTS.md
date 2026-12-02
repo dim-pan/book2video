@@ -6,6 +6,7 @@ This repo turns a book into a film with consistent characters. It is built for y
   and links a reference file per stage. Everything creative (what to film, every prompt, every judgement) is yours.
 - **The CLI** (`b2v`, in [cli/](cli/)): the mechanical half. It calls fal with caching and a hard budget, uploads
   files, grabs frames and cuts the film. Install: `uv tool install "git+https://github.com/dim-pan/book2video#subdirectory=cli"`.
+- **Styles**: photoreal by default; presets in [skills/book2video/references/styles.md](skills/book2video/references/styles.md).
 - **An example project**: [examples/art-of-war/](examples/art-of-war/) (bible, script, thesis for one scene).
 
 Install the skill into your agent:

@@ -24,7 +24,7 @@ def cmd_init(a):
     f = root / "project.json"
     if f.exists():
         raise SystemExit(f"{f} already exists")
-    cfg = {"title": a.title, "author": a.author or "", "mode": a.mode, "runtime_min": a.runtime,
+    cfg = {"title": a.title, "author": a.author or "", "mode": a.mode, "runtime_min": a.runtime, "style": a.style,
            "resolution": "768P", "aspect_ratio": "16:9", "budget_usd": None,
            "source": {"gutenberg_id": a.gutenberg, "file": a.file}}
     f.write_text(json.dumps(cfg, indent=2))
@@ -123,6 +123,7 @@ def main(argv=None):
     s.add_argument("--runtime", type=float, default=10, help="target minutes (summary mode)")
     s.add_argument("--gutenberg", type=int)
     s.add_argument("--file")
+    s.add_argument("--style", default="photoreal", help="look of the film; presets in the skill's references/styles.md")
     s.set_defaults(fn=cmd_init)
 
     s = sub.add_parser("ingest", help="fetch a public-domain text into source.txt and book.json")
