@@ -3,9 +3,9 @@
 The whole book in 11 minutes 31 seconds: 74 shots in 13 chapters, at 480p. This is the working draft (the
 1080p pass is still to do).
 
-[![Watch the film](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg)](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)
+[![Watch the film](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg)](https://dim-pan.github.io/book2video/)
 
-**[Watch / download the film (mp4)](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)**
+**[Watch the film](https://dim-pan.github.io/book2video/)** (or [download the mp4](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4))
 
 Made with one prompt to the agent and six rounds of notes from a viewer ("I'm lost", "Robin says the forester's
 line", "he walks in the river"). Each note became a rule in the skill.

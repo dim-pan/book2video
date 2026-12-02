@@ -29,9 +29,9 @@ https://github.com/user-attachments/assets/b2eab079-dad8-4b8c-b72d-966f75206b6c
 
 ## Example: Robin Hood, the whole book in 11 minutes
 
-[![Robin Hood, made with book2video](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg)](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)
+[![Robin Hood, made with book2video](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-poster.jpg)](https://dim-pan.github.io/book2video/)
 
-**[Watch the film](https://github.com/dim-pan/book2video/releases/download/example-robin-hood/robin-hood-480p.mp4)** (480p draft, 74 shots): Howard Pyle's *The Merry Adventures of Robin Hood*, every chapter seen and named. Cost **$45.36** including retakes; a clean run of the same script is about $38 at 480p, $115 at 1080p. Script, bible and the full cost breakdown: [examples/robin-hood](examples/robin-hood/).
+**[Watch the film](https://dim-pan.github.io/book2video/)** (480p draft, 74 shots): Howard Pyle's *The Merry Adventures of Robin Hood*, every chapter seen and named. Cost **$45.36** including retakes; a clean run of the same script is about $38 at 480p, $115 at 1080p. Script, bible and the full cost breakdown: [examples/robin-hood](examples/robin-hood/).
 
 ## Install
 
