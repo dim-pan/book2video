@@ -1,0 +1,1006 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Sherwood Forest, long ago",
+      "location": null,
+      "montage": false,
+      "shots": [
+        {
+          "id": "s01_01",
+          "duration": 15,
+          "in_frame": [
+            "young_robin"
+          ],
+          "action": "Wide shot, the camera low among wildflowers: young Robin strides toward us along a green forest path at dawn in May, longbow in hand, past hedgerows of white apple blossom and daisies, sunbeams slanting through the oaks, birds singing. He walks out of frame to the right.",
+          "cut": true,
+          "narration": "England, long ago. A young man named Robin, eighteen years old and the best archer in the land, set out for Nottingham, where the Sheriff had called an archery contest. On the way he met a band of the King's foresters, who guarded the royal deer."
+        },
+        {
+          "id": "s01_02",
+          "duration": 7,
+          "in_frame": [
+            "foresters"
+          ],
+          "action": "Wide shot of a sunny glade: beneath a great spreading oak on the left, fifteen foresters sit on the grass around a huge pie, drinking from great horns of ale drawn from a barrel, laughing and singing, all facing each other in a rough circle. Slow push-in. Native ambient sound of laughter and birds.",
+          "cut": true
+        },
+        {
+          "id": "s01_03",
+          "duration": 6,
+          "in_frame": [
+            "foresters",
+            "young_robin"
+          ],
+          "action": "Medium shot, reverse angle, from just behind young Robin's right shoulder in a sunny May glade: Robin is a soft blurred shape at the left edge of frame with his back to us. Beneath a great oak the foresters sit in a circle on the grass facing us, ale horns in hand. The biggest forester, a burly black-bearded man in the middle, looks straight at Robin, raises his ale horn and jeers: \"Hulloa, where goest thou, little lad, with thy one-penny bow and thy farthing shafts?\" Only the biggest forester speaks; the others roar with laughter. Robin never turns his face to us.",
+          "cut": true,
+          "dialogue": "Hulloa, where goest thou, little lad, with thy one-penny bow and thy farthing shafts?",
+          "speakers": [
+            "forester"
+          ]
+        },
+        {
+          "id": "s01_04",
+          "duration": 10,
+          "in_frame": [
+            "young_robin"
+          ],
+          "action": "Medium close-up, new angle, in the sunny May glade: young Robin on the forest path, face flushed with anger, looks to the left at the foresters off screen, then turns and points with his bow arm away to the right, down the long glade into the distance, and says hotly: \"Yonder, at the glade's end, I see a herd of deer. I'll hold you twenty marks that I cause the best hart among them to die.\" Only Robin speaks. One continuous shot, no cuts.",
+          "cut": true,
+          "dialogue": "Yonder, at the glade's end, I see a herd of deer. I'll hold you twenty marks that I cause the best hart among them to die.",
+          "speakers": [
+            "young_robin"
+          ]
+        },
+        {
+          "id": "s01_05",
+          "duration": 14,
+          "in_frame": [
+            "young_robin"
+          ],
+          "action": "Wide shot from behind young Robin's right shoulder in a sunny May forest glade, one continuous shot, no cuts: fifty paces away, alone in the middle of the glade, a single great red hart stands broadside, facing left. Robin draws his yew bow to his ear and looses; the arrow flies straight down the glade and strikes the hart's flank; the hart stumbles, falls onto its side in the grass and lies still. Real time, no slow motion.",
+          "cut": true,
+          "narration": "Robin won his bet. But the deer belonged to the King, and a quarrel with the foresters ended in a death. Now Robin was an outlaw, with a price on his head, and he fled into Sherwood Forest."
+        },
+        {
+          "id": "s01_06",
+          "duration": 7,
+          "in_frame": [
+            "young_robin"
+          ],
+          "action": "Wide shot at dusk: young Robin runs alone into the deep shadowy oak forest away from us, the light fading red behind the trees, until the greenwood swallows him.",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The merry band",
+      "location": "greenwood",
+      "montage": true,
+      "shots": [
+        {
+          "id": "s02_01",
+          "duration": 15,
+          "in_frame": [
+            "merry_men"
+          ],
+          "action": "Wide shot: yeomen in Lincoln green come walking into a sunny forest glade from every side, carrying bows and bundles, greeting one another.",
+          "cut": true,
+          "narration": "Other men joined him in the forest: poor men, and men the law had treated unfairly. Within a year there were a hundred of them. They chose Robin as their leader, and swore to take from the rich and give to the poor."
+        },
+        {
+          "id": "s02_02",
+          "duration": 5,
+          "in_frame": [
+            "robin",
+            "merry_men"
+          ],
+          "action": "Wide shot: beneath the huge spreading oak, Robin Hood, now a grown man with a golden beard, stands on the mossy roots facing the band of yeomen in Lincoln green gathered before him; they raise their bows and cheer him.",
+          "cut": true,
+          "plates": [
+            "greenwood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "The log bridge",
+      "location": "log_bridge",
+      "montage": false,
+      "shots": [
+        {
+          "id": "s03_01",
+          "duration": 11,
+          "in_frame": [
+            "robin",
+            "little_john"
+          ],
+          "action": "Wide shot on a bright summer morning, the camera low on the grassy near bank, right behind the near end of a single felled log that bridges a pebbly brook: the log runs straight away from us across the water to the far bank. One continuous shot, no cuts: Robin Hood comes in from the left along the dry grassy near bank, stops beside the near end of the log, his back half to us, and looks across. On the far bank a giant of a man in russet leather walks out of the trees to the far end of the log. They stare at each other across the log; then both step up onto their own ends of it at the same moment. Nobody steps into the water; the brook flows under the log from left to right.",
+          "cut": true,
+          "narration": "One day Robin came to a stream crossed by a single narrow log. A giant of a stranger was coming the other way, and neither would step aside.",
+          "plates": [
+            "log_bridge"
+          ]
+        },
+        {
+          "id": "s03_02",
+          "duration": 7,
+          "in_frame": [
+            "robin",
+            "little_john"
+          ],
+          "action": "(reused)",
+          "dialogue": "Now stand thou back, and let the better man cross first.",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s03_03",
+          "duration": 9,
+          "in_frame": [
+            "robin",
+            "little_john"
+          ],
+          "action": "(reused)",
+          "narration": "They fought with wooden staffs, and the stranger knocked Robin into the water."
+        },
+        {
+          "id": "s03_04",
+          "duration": 8,
+          "in_frame": [
+            "robin",
+            "little_john"
+          ],
+          "action": "(reused)",
+          "dialogue": "And where art thou now, my good lad? Oh, in the flood and floating adown with the tide.",
+          "speakers": [
+            "little_john",
+            "robin"
+          ]
+        },
+        {
+          "id": "s03_05",
+          "duration": 13,
+          "in_frame": [
+            "little_john",
+            "will_stutely",
+            "merry_men"
+          ],
+          "action": "Medium-wide shot under the great oak: Little John, a giant, stands laughing in the middle of the yeomen in Lincoln green; Will Stutely, standing on a stump in front of him, pours a brimming pot of ale over Little John's head so it streams down his bushy beard, and everyone roars with laughter.",
+          "cut": true,
+          "narration": "Robin laughed, and asked the stranger to join the band. His name was John Little, so as a joke the men named the giant Little John. He became Robin's closest friend.",
+          "plates": [
+            "greenwood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "The Sheriff's warrant",
+      "location": null,
+      "montage": true,
+      "shots": [
+        {
+          "id": "s04_01",
+          "duration": 11,
+          "in_frame": [
+            "sheriff"
+          ],
+          "action": "Medium shot: the Sheriff of Nottingham, alone in his torchlit stone hall, slams his fist down on the table and glares straight ahead.",
+          "cut": true,
+          "narration": "The Sheriff of Nottingham was Robin's great enemy, and he wanted him caught. He sent a tinker into the forest, carrying a warrant for Robin's arrest."
+        },
+        {
+          "id": "s04_02",
+          "duration": 5,
+          "in_frame": [
+            "tinker"
+          ],
+          "action": "Wide shot: a burly tinker swaggers down a shady country lane beside grass full of daisies, coming toward the camera, singing, his bag and hammer on his back and his crabstaff in his hand.",
+          "cut": true
+        },
+        {
+          "id": "s04_03",
+          "duration": 6,
+          "in_frame": [
+            "robin",
+            "tinker"
+          ],
+          "action": "Medium shot inside a low timbered inn: the tinker sprawls asleep at the table on the right, snoring, head on his arm, ale cups before him. On the left Robin Hood leans over, grinning, and with deft fingers slips a rolled parchment with a great red seal out of the tinker's pouch.",
+          "cut": true,
+          "narration": "Robin got the tinker drunk at an inn, and stole the warrant from his pocket."
+        },
+        {
+          "id": "s04_04",
+          "duration": 5,
+          "in_frame": [
+            "robin",
+            "tinker",
+            "little_john"
+          ],
+          "action": "Wide shot on a moonlit forest path: the tinker on the left clasps Robin Hood's hand and laughs, while Little John claps him on the back; the three turn and walk away from us into the forest together.",
+          "cut": true,
+          "narration": "In the end the tinker joined the band himself."
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "The golden arrow",
+      "location": "nottingham_range",
+      "montage": false,
+      "shots": [
+        {
+          "id": "s05_01",
+          "duration": 8,
+          "in_frame": [
+            "townsfolk"
+          ],
+          "action": "Wide shot from high above the meadow before Nottingham's grey town wall on a bright morning: a great crowd of townsfolk fills the tiered benches, coloured flags flutter on the striped tent, and far away the round straw target stands at the end of the green range.",
+          "cut": true,
+          "narration": "The Sheriff set a trap: a contest for a golden arrow. Robin came anyway, in disguise.",
+          "plates": [
+            "nottingham_range"
+          ]
+        },
+        {
+          "id": "s05_02",
+          "duration": 7,
+          "in_frame": [
+            "robin_disguised",
+            "gilbert",
+            "sheriff",
+            "townsfolk"
+          ],
+          "action": "(reused)",
+          "cut": true,
+          "dialogue": "Now, thou ragged knave, let me see thee shoot a better shaft than that.",
+          "speakers": [
+            "sheriff"
+          ]
+        },
+        {
+          "id": "s05_03",
+          "duration": 7,
+          "in_frame": [
+            "robin_disguised",
+            "townsfolk"
+          ],
+          "action": "(reused)",
+          "cut": true,
+          "narration": "In rags, with a patch over one eye, Robin beat the best archers in England, and the Sheriff himself handed him the prize, never knowing who he was."
+        },
+        {
+          "id": "s05_04",
+          "duration": 7,
+          "in_frame": [
+            "townsfolk"
+          ],
+          "action": "(reused)",
+          "cut": true
+        },
+        {
+          "id": "s05_05",
+          "duration": 10,
+          "in_frame": [
+            "robin_disguised",
+            "robin_stained",
+            "merry_men"
+          ],
+          "action": "Medium shot at dusk under the great oak, a campfire and torches glowing orange in the blue evening, one continuous shot, no cuts: the tattered stranger in scarlet (image 1) sits on the mossy roots holding up a shining golden arrow while disguised yeomen laugh around him. He pulls the black patch off his eye and tugs the scarlet rags off over his head; underneath he is dressed all in Lincoln green exactly as image 2, his hair and beard still dark brown.",
+          "cut": true,
+          "narration": "Back in the forest, Robin threw off his disguise. He had dyed his golden hair brown with walnut juice, and now it would not wash out.",
+          "plates": [
+            "greenwood"
+          ]
+        },
+        {
+          "id": "s05_06",
+          "duration": 6,
+          "in_frame": [
+            "robin_stained"
+          ],
+          "action": "Medium close-up at dusk under the great oak, warm firelight on his face, dark blue forest behind: Robin Hood in Lincoln green, his hair and beard still stained dark brown, holds the golden arrow, rubs his brown beard ruefully and laughs: \"Easy come these things away, but walnut stain cometh not so speedily from yellow hair.\"",
+          "cut": true,
+          "dialogue": "Easy come these things away, but walnut stain cometh not so speedily from yellow hair.",
+          "speakers": [
+            "robin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "Will Stutely rescued",
+      "location": null,
+      "montage": true,
+      "shots": [
+        {
+          "id": "s06_01",
+          "duration": 15,
+          "in_frame": [
+            "will_stutely_friar"
+          ],
+          "action": "Low close shot inside a dim timbered inn by candlelight, one continuous shot, no cuts: a man in a brown friar's gown sits on a bench with his cowl drawn low, hands folded. A big grey house cat rubs against his shins and pushes its head under the hem of the gown, lifting it up to his knee so bright Lincoln-green hose show clearly underneath. The camera stays low on the hem and the green hose.",
+          "cut": true,
+          "narration": "Will Stutely, one of Robin's men, went into town dressed as a friar to spy. But a cat lifted the hem of his robe, his green clothes showed, and he was caught. The Sheriff sentenced him to hang."
+        },
+        {
+          "id": "s06_02",
+          "duration": 6,
+          "in_frame": [
+            "sheriff",
+            "men_at_arms",
+            "will_stutely"
+          ],
+          "action": "Wide shot at sunset outside Nottingham's great gate: a column of men-at-arms with spears marches out toward us, the Sheriff riding a white horse at their head, and behind him a cart in which Will Stutely stands with his hands bound, his head high.",
+          "cut": true
+        },
+        {
+          "id": "s06_03",
+          "duration": 8,
+          "in_frame": [
+            "little_john",
+            "will_stutely",
+            "men_at_arms"
+          ],
+          "action": "Medium shot by the cart in the crowd at sunset: Little John bursts through the men-at-arms, leaps up onto the cart beside Will Stutely, cuts the ropes on his wrists and hands him a sword; the two stand back to back facing the soldiers.",
+          "cut": true,
+          "narration": "At the gallows, Little John jumped out of the crowd and cut him free, and the whole band carried him home to Sherwood."
+        },
+        {
+          "id": "s06_04",
+          "duration": 6,
+          "in_frame": [
+            "merry_men",
+            "will_stutely"
+          ],
+          "action": "Wide shot at sunset: the yeomen in Lincoln green move away from us across green fields in a close rank, bows ready, with Will Stutely in the middle, toward the dark line of Sherwood far away.",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "title": "Robin Hood turns butcher",
+      "location": null,
+      "montage": false,
+      "shots": [
+        {
+          "id": "s07_01",
+          "duration": 10,
+          "in_frame": [
+            "robin_butcher"
+          ],
+          "action": "Wide shot on a sunlit forest road: Robin Hood, in a butcher's apron, drives a stout cart hung with meat and pulled by a fine mare toward the camera, reins in his hands, whistling.",
+          "cut": true,
+          "narration": "Next, Robin bought a butcher's cart and went to Nottingham market. He sold his meat so cheaply that the whole town crowded round him."
+        },
+        {
+          "id": "s07_02",
+          "duration": 7,
+          "in_frame": [
+            "robin_butcher",
+            "townsfolk"
+          ],
+          "action": "Medium-wide shot in the busy market of Nottingham in daylight: Robin Hood in his butcher's apron stands behind his stall facing us, meat spread on the bench, clattering his cleaver on his steel, and calls out loudly to the laughing crowd in front of him: \"Now, who'll buy? Who'll buy?\" Only Robin speaks.",
+          "cut": true,
+          "dialogue": "Now, who'll buy? Who'll buy?",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s07_03",
+          "duration": 8,
+          "in_frame": [
+            "sheriff",
+            "robin_butcher",
+            "townsfolk"
+          ],
+          "action": "Wide shot inside the great timbered Guild Hall: long tables laden with food and many butchers feasting. At the raised table under the canopy, the Sheriff of Nottingham beckons Robin Hood in his butcher's apron to sit close beside him on his right, and they sit side by side facing the hall.",
+          "cut": true,
+          "narration": "The Sheriff took this butcher for a rich fool, and sat him at his side at a feast, hoping to cheat him.",
+          "plates": [
+            "guild_hall"
+          ]
+        },
+        {
+          "id": "s07_04",
+          "duration": 9,
+          "in_frame": [
+            "robin_butcher",
+            "sheriff"
+          ],
+          "action": "Medium two-shot at the Sheriff's high table in the candlelit hall, new angle: Robin Hood in his butcher's apron on the left, three-quarters toward us, leans toward the Sheriff on the right with a merry, secret look and says: \"Five hundred and more horned beasts have I and my brothers, and none of them have we been able to sell.\" Only Robin speaks; the Sheriff listens in silence, his greedy eyes widening.",
+          "cut": true,
+          "dialogue": "Five hundred and more horned beasts have I and my brothers, and none of them have we been able to sell.",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s07_05",
+          "duration": 7,
+          "in_frame": [
+            "sheriff",
+            "robin_butcher"
+          ],
+          "action": "Medium tracking shot on a shady forest road: the Sheriff rides a horse on the right and Robin Hood in his butcher's apron walks beside him on the left; the Sheriff glances nervously at the dark trees and mutters: \"may Heaven and its saints preserve us this day from a rogue men call Robin Hood.\" Robin hides a grin.",
+          "cut": true,
+          "dialogue": "May Heaven and its saints preserve us this day from a rogue men call Robin Hood.",
+          "speakers": [
+            "sheriff"
+          ]
+        },
+        {
+          "id": "s07_06",
+          "duration": 6,
+          "in_frame": [
+            "robin_butcher",
+            "sheriff"
+          ],
+          "action": "Wide shot from behind them on a shady forest road in daylight, where the road bends: on the right the Sheriff rides his horse, on the left Robin Hood in his butcher's apron walks beside him. Ahead of them a herd of dun deer trips across the path from left to right. Robin stops and points ahead at the deer with his right arm. The Sheriff stays on his horse the whole time.",
+          "cut": true,
+          "narration": "The Sheriff rode out with him to buy his cattle, straight into Sherwood Forest."
+        },
+        {
+          "id": "s07_07",
+          "duration": 7,
+          "in_frame": [
+            "robin_butcher",
+            "sheriff"
+          ],
+          "action": "Medium shot, new angle facing them: Robin Hood on the left, grinning, sweeps his arm out to the right and says: \"These are my horned beasts, good Master Sheriff. How dost thou like them? Are they not fat and fair to see?\" On the horse beside him the Sheriff's face falls.",
+          "cut": true,
+          "dialogue": "These are my horned beasts, good Master Sheriff. How dost thou like them? Are they not fat and fair to see?",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s07_08",
+          "duration": 8,
+          "in_frame": [
+            "robin",
+            "sheriff",
+            "merry_men"
+          ],
+          "action": "Medium-wide shot at night under the great oak, fires and torches glowing: the yeomen feast on the grass; Robin Hood, now in his Lincoln green, stands over the glum Sheriff seated on a log and says with a bow: \"We keep a merry inn here in the greenwood, but whoever becometh our guest must pay his reckoning.\"",
+          "cut": true,
+          "dialogue": "We keep a merry inn here in the greenwood, but whoever becometh our guest must pay his reckoning.",
+          "speakers": [
+            "robin"
+          ],
+          "plates": [
+            "greenwood"
+          ]
+        },
+        {
+          "id": "s07_09",
+          "duration": 7,
+          "in_frame": [
+            "little_john",
+            "sheriff"
+          ],
+          "action": "Close shot at night under the great oak in the dark forest, orange firelight flickering on their faces: Little John pours a heap of silver and gold coins out of a fat purse onto a cloth on the ground and counts them, grinning; behind him the Sheriff sits on a log, watching, miserable.",
+          "cut": true,
+          "narration": "The Sheriff paid for his supper with three hundred pounds, and went home with nothing."
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "The band grows",
+      "location": null,
+      "montage": true,
+      "shots": [
+        {
+          "id": "s08_01",
+          "duration": 6,
+          "in_frame": [
+            "little_john_scarlet",
+            "townsfolk"
+          ],
+          "action": "Wide shot of a busy autumn fair before Nottingham's town gate, booths and coloured tents: Little John, dressed all in scarlet, strides through the crowd toward us, head and shoulders above everyone.",
+          "cut": true,
+          "narration": "Year by year the band grew, and its fame spread across the land."
+        },
+        {
+          "id": "s08_02",
+          "duration": 7,
+          "in_frame": [
+            "little_john",
+            "arthur_a_bland"
+          ],
+          "action": "Wide shot in a forest clearing: the tanner on the right swings his quarterstaff and cracks Little John on the head; Little John on the left falls flat on his back in the grass, his cudgel flying from his hand. Real time, real weight.",
+          "cut": true,
+          "narration": "A tanner named Arthur a Bland knocked down Little John himself, and was asked to join."
+        },
+        {
+          "id": "s08_03",
+          "duration": 8,
+          "in_frame": [
+            "will_scarlet"
+          ],
+          "action": "Medium-wide shot on a dusty highway: the young man in scarlet silk grips a young sapling by the roadside, sets his heel against the ground and with one mighty pull plucks it up by the roots, soil spraying.",
+          "cut": true,
+          "narration": "Will Scarlet, Robin's own cousin, came too: a man strong enough to pull a young tree out of the ground."
+        },
+        {
+          "id": "s08_04",
+          "duration": 8,
+          "in_frame": [
+            "midge",
+            "robin",
+            "little_john"
+          ],
+          "action": "Medium-wide shot on a country road: the flour-dusted young miller on the right flings two great handfuls of white meal into the faces of Robin Hood and Little John on the left, who stagger back coughing and blinded in a white cloud.",
+          "cut": true,
+          "narration": "Midge, the miller's son, blinded Robin and Little John with a bag of flour, and they liked him for it."
+        },
+        {
+          "id": "s08_05",
+          "duration": 10,
+          "in_frame": [
+            "allan_a_dale"
+          ],
+          "action": "Wide shot at sunset: by the side of a still pool, beneath a willow, a young man lies on the grass on his face, weeping; from the willow branches above him hangs a beautiful harp inlaid with gold and silver.",
+          "cut": true,
+          "narration": "And there was Allan a Dale, a young singer, whose sweetheart was about to be married off to a rich old knight. Robin promised to help him."
+        },
+        {
+          "id": "s08_06",
+          "duration": 5,
+          "in_frame": [
+            "allan_a_dale",
+            "robin",
+            "merry_men"
+          ],
+          "action": "Wide shot at night in the greenwood: a great fire throws a red glow; the young minstrel sits by it playing his harp and singing while Robin Hood and the yeomen listen, rapt.",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "title": "Friar Tuck",
+      "location": "friar_ford",
+      "montage": false,
+      "shots": [
+        {
+          "id": "s09_01",
+          "duration": 8,
+          "in_frame": [
+            "friar_tuck"
+          ],
+          "action": "Wide shot of a lily-padded stream on a summer afternoon: under a great willow on the near bank, half hidden by ferns, a stout friar sits with his broad back against the trunk, eating a meat pie and drinking from a flask, singing merrily to himself. Slow push-in.",
+          "cut": true,
+          "narration": "Robin had heard of a jolly fighting friar named Tuck, who lived by a river ford, and he went looking for him.",
+          "plates": [
+            "friar_ford"
+          ]
+        },
+        {
+          "id": "s09_02",
+          "duration": 8,
+          "in_frame": [
+            "robin",
+            "friar_tuck"
+          ],
+          "action": "Medium two-shot on the bank, the stream behind them: Robin Hood on the left, in Lincoln green with a sword at his side, smiles sweetly down at the friar on the right, who has stood up, and says: \"Methinks thy shoulders are stout and broad; couldst thou not find it in thy heart to carry me across?\"",
+          "cut": true,
+          "dialogue": "Methinks thy shoulders are stout and broad; couldst thou not find it in thy heart to carry me across?",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s09_03",
+          "duration": 9,
+          "in_frame": [
+            "friar_tuck",
+            "robin"
+          ],
+          "action": "Medium shot, new angle on the friar: the friar on the right puts on a holy face, folds his hands and says meekly: \"Did not the holy Saint Christopher ever carry the stranger across the river? And should I, poor sinner that I am, be ashamed to do likewise?\" Then he bends his broad back toward Robin Hood on the left.",
+          "cut": true,
+          "dialogue": "Did not the holy Saint Christopher ever carry the stranger across the river? And should I, poor sinner that I am, be ashamed to do likewise?",
+          "speakers": [
+            "friar_tuck"
+          ]
+        },
+        {
+          "id": "s09_10",
+          "duration": 12,
+          "in_frame": [
+            "friar_tuck",
+            "robin"
+          ],
+          "action": "Wide shot from the near bank on a sunny summer afternoon, one continuous shot, no cuts: the stout friar wades through the shallow pebbly ford away from us, carrying Robin Hood on his back, two swords in their scabbards tucked under the friar's arm. On the far bank Robin hops down, turns and holds out his hand for his sword. The friar hugs both swords to his chest, shakes his head with a sly grin and points back across the water toward us. Nobody speaks.",
+          "cut": true,
+          "narration": "The friar carried him over, with Robin's sword tucked under his arm to keep it dry. But on the far bank he kept it, and said that now Robin must carry him back.",
+          "plates": [
+            "friar_ford"
+          ]
+        },
+        {
+          "id": "s09_04",
+          "duration": 8,
+          "in_frame": [
+            "robin",
+            "friar_tuck"
+          ],
+          "action": "Wide shot from the near bank: Robin Hood wades through the ford away from us toward the far bank, staggering under the weight of the fat friar riding on his back, the friar's legs kicking happily. Robin grumbles: \"Thou cunning Friar, thou hast me fair and fast enow.\"",
+          "cut": true,
+          "dialogue": "Thou cunning Friar, thou hast me fair and fast enow.",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s09_05",
+          "duration": 12,
+          "in_frame": [
+            "friar_tuck",
+            "robin"
+          ],
+          "action": "Wide shot from the bank: now the friar wades into the ford carrying Robin Hood on his back, splashing through the shallows, breaking the smooth water into rings. In the middle, where the water is deepest, he stops, then with a sudden heave of his shoulders throws Robin over his head into the stream with a huge splash. Real time, one continuous shot, no cuts.",
+          "cut": true,
+          "narration": "Robin carried the friar back. Then he snatched up the swords, and made the friar carry him over once more. But in the deepest part of the river, the friar threw him in."
+        },
+        {
+          "id": "s09_06",
+          "duration": 6,
+          "in_frame": [
+            "friar_tuck",
+            "robin"
+          ],
+          "action": "Continuing from the last shot: Robin Hood sits up in the stream, soaked and spluttering; the friar stands in the water above him, laughing, and calls: \"let that cool thy hot spirit, if it may.\"",
+          "dialogue": "Let that cool thy hot spirit, if it may.",
+          "speakers": [
+            "friar_tuck"
+          ]
+        },
+        {
+          "id": "s09_07",
+          "duration": 8,
+          "in_frame": [
+            "robin",
+            "friar_tuck"
+          ],
+          "action": "Medium two-shot on the bank, later: Robin Hood, dripping wet on the left, stares at the friar on the right and asks: \"art thou the man that I have been at such pains to seek all day, and have got such a ducking for?\" The friar laughs and claps him on the shoulder.",
+          "cut": true,
+          "dialogue": "art thou the man that I have been at such pains to seek all day, and have got such a ducking for?",
+          "speakers": [
+            "robin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Righting wrongs",
+      "location": null,
+      "montage": true,
+      "shots": [
+        {
+          "id": "s10_01",
+          "duration": 12,
+          "in_frame": [
+            "robin_minstrel",
+            "ellen",
+            "sir_stephen"
+          ],
+          "action": "Medium-wide shot indoors inside a small grey stone country church lit by candles, stone walls and an arched window behind, one continuous shot, no cuts: exactly two people stand side by side before the altar, a gap between them: the pale young bride in white on the left and the rich old knight in crimson and fur on the right. From a stone pillar at the left a man in a minstrel's coat fluttering with red and yellow ribbons strides three steps forward and stands between them, facing them. Only one bride, only one old knight.",
+          "cut": true,
+          "narration": "Friar Tuck joined the band just in time. At the wedding of Allan's sweetheart, Ellen, to the rich old knight, Robin, dressed as a minstrel, stepped between them and stopped it."
+        },
+        {
+          "id": "s10_02",
+          "duration": 6,
+          "in_frame": [
+            "allan_a_dale",
+            "ellen",
+            "friar_tuck"
+          ],
+          "action": "Medium shot indoors in the same small grey stone church, candlelit, grey stone walls and an arched window behind, no trees, no sky, no grass: Friar Tuck stands behind the altar facing us and joins the hands of the young minstrel on the left and the bride in white on the right, who smile at each other.",
+          "cut": true,
+          "narration": "And Friar Tuck married Ellen to Allan instead."
+        },
+        {
+          "id": "s10_03",
+          "duration": 7,
+          "in_frame": [
+            "sir_richard"
+          ],
+          "action": "Wide shot: a sorrowful knight in a long grey robe rides slowly over a hill and down a stony road toward the camera, head bowed.",
+          "cut": true,
+          "narration": "Sir Richard, a good knight, was about to lose his land to a greedy abbot over a debt."
+        },
+        {
+          "id": "s10_04",
+          "duration": 7,
+          "in_frame": [
+            "little_john",
+            "sir_richard"
+          ],
+          "action": "Close shot at night by torchlight: Little John strikes an iron-bound chest three times with a mallet; it bursts open and a heap of gold coins rolls out, gleaming red in the torchlight, while the grey knight behind it stares.",
+          "cut": true,
+          "narration": "Robin's men broke open a rich man's strongbox, and Robin lent the knight all he needed."
+        },
+        {
+          "id": "s10_05",
+          "duration": 6,
+          "in_frame": [
+            "sir_richard"
+          ],
+          "action": "Medium shot in a monastery refectory: the grey knight stands at a long table and pours a glittering stream of gold coins out of a bag onto it, in front of a fat, astonished prior in black.",
+          "cut": true,
+          "narration": "Sir Richard paid back every coin, and became Robin's loyal friend."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "More adventures",
+      "location": null,
+      "montage": true,
+      "shots": [
+        {
+          "id": "s11_01",
+          "duration": 9,
+          "in_frame": [
+            "little_john_friar"
+          ],
+          "action": "Wide shot on a sunny country road: the giant in a grey friar's robe far too short for him, his bare shins showing, tramps along carrying a basket of eggs, laughing with three pretty village lasses who walk beside him.",
+          "cut": true,
+          "narration": "There were many more adventures. Little John went begging dressed as a friar, and spent the day singing with three country girls.",
+          "clip_volume": 0.0
+        },
+        {
+          "id": "s11_02",
+          "duration": 7,
+          "in_frame": [
+            "robin"
+          ],
+          "action": "Wide shot from behind Robin Hood at a great archery field outside London: he draws and looses; far down the range the arrow strikes the very centre of the target, beside two other arrows already there.",
+          "cut": true,
+          "narration": "Queen Eleanor herself invited Robin to London to shoot in a royal contest, and he won."
+        },
+        {
+          "id": "s11_03",
+          "duration": 7,
+          "in_frame": [
+            "robin"
+          ],
+          "action": "Wide shot at night outside a high stone castle wall, the camera standing on the grass on the outside, looking at the wall; orange torchlight glows and flickers from beyond the wall, with distant shouts. One continuous shot, no cuts: Robin Hood's hands grip the top of the wall from the far side, then his head and shoulders appear over it; he swings his legs over the top toward us, hangs from the near side for a moment, drops onto the grass on our side, crouches, then sprints away past the camera to the right into the dark. He comes over from the far side and lands on our side.",
+          "cut": true,
+          "narration": "But the King's men chased him, and Robin had to run for his life all the way back to Sherwood."
+        },
+        {
+          "id": "s11_04",
+          "duration": 7,
+          "in_frame": [
+            "guy_of_gisbourne"
+          ],
+          "action": "Medium-wide shot in a dark forest: a fierce man clad from head to foot in a hairy horse's hide, the horse's ears standing up on his hood, steps out from behind an oak, bow in hand, peering around.",
+          "cut": true,
+          "narration": "Then the Sheriff hired Guy of Gisbourne to hunt Robin down. Robin outfought him too."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "King Richard comes to Sherwood",
+      "location": null,
+      "montage": false,
+      "shots": [
+        {
+          "id": "s12_01",
+          "duration": 9,
+          "in_frame": [
+            "king_richard",
+            "townsfolk"
+          ],
+          "action": "Wide shot of a crowded Nottingham street hung with banners: a royal procession rides toward the camera, knights two by two, and in their midst King Richard on a great horse, bowing to the cheering crowds on both sides.",
+          "cut": true,
+          "narration": "Years passed. King Richard the Lionheart came home from the Crusades, and rode through Nottingham in triumph."
+        },
+        {
+          "id": "s12_02",
+          "duration": 8,
+          "in_frame": [
+            "king_richard"
+          ],
+          "action": "Medium shot at a torchlit feast: King Richard sits at the head of the table, smiling, cup in hand, leans forward and says: \"I would freely give a hundred pounds to meet this roguish fellow, Robin Hood, and to see somewhat of his doings in Sherwood Forest.\"",
+          "cut": true,
+          "dialogue": "I would freely give a hundred pounds to meet this roguish fellow, Robin Hood, and to see somewhat of his doings in Sherwood Forest.",
+          "speakers": [
+            "king_richard"
+          ]
+        },
+        {
+          "id": "s12_03",
+          "duration": 11,
+          "in_frame": [
+            "king_richard_friar",
+            "black_friars",
+            "merry_men"
+          ],
+          "action": "Wide shot on a forest road: seven tall riders in black friars' habits, cowls drawn up, ride slowly toward the camera, the tallest at their head. Suddenly the bushes on both sides of the road crackle and dozens of yeomen in Lincoln green burst out and surround them.",
+          "cut": true,
+          "narration": "So the King and his knights rode into Sherwood dressed as monks. Robin stopped them, and dared the tall friar to a shooting game, with a forfeit for whoever missed."
+        },
+        {
+          "id": "s12_04",
+          "duration": 7,
+          "in_frame": [
+            "robin",
+            "king_richard_friar"
+          ],
+          "action": "Medium two-shot in the greenwood: Robin Hood on the left, laughing, holds out his cheek to the tall Black Friar on the right and says: \"I prythee, brother, wilt thou take my punishing into thy holy hands?\"",
+          "cut": true,
+          "dialogue": "I prythee, brother, wilt thou take my punishing into thy holy hands?",
+          "speakers": [
+            "robin"
+          ],
+          "plates": [
+            "greenwood"
+          ]
+        },
+        {
+          "id": "s12_05",
+          "duration": 7,
+          "in_frame": [
+            "king_richard_friar",
+            "robin",
+            "merry_men"
+          ],
+          "action": "Continuing from the last shot: the tall Black Friar on the right rolls back his sleeve, swings his arm and deals Robin Hood a mighty buffet; Robin goes flying headlong onto the grass to the left, and the yeomen around them roar with laughter. Real time, real weight, one continuous shot.",
+          "narration": "Robin missed, and paid the forfeit. The tall friar was far stronger than he looked.",
+          "clip_volume": 0.15
+        },
+        {
+          "id": "s12_06",
+          "duration": 14,
+          "in_frame": [
+            "king_richard_friar",
+            "robin",
+            "merry_men"
+          ],
+          "action": "Medium-wide shot under the great oak in the greenwood in afternoon light, one continuous shot, no cuts: on the right stands the tall Black Friar in his black habit, side-on to us, facing left; on the left Robin Hood and the yeomen in Lincoln green stand facing him, all looking at him. He throws his black cowl back onto his shoulders, revealing golden hair and a golden beard: the face of King Richard. He still wears the black habit. Robin and the yeomen freeze, staring at him.",
+          "cut": true,
+          "narration": "Then Sir Richard, Robin's friend, arrived, saw the tall friar's face, and knelt. The friar threw back his hood. It was King Richard himself, and the outlaws fell to their knees.",
+          "plates": [
+            "greenwood"
+          ]
+        },
+        {
+          "id": "s12_07",
+          "duration": 5,
+          "in_frame": [
+            "robin",
+            "merry_men"
+          ],
+          "action": "Low wide shot under the great oak: Robin Hood and all the yeomen in Lincoln green fall to their knees on the grass, heads bowed.",
+          "cut": true
+        },
+        {
+          "id": "s12_08",
+          "duration": 8,
+          "in_frame": [
+            "king_richard_friar",
+            "robin"
+          ],
+          "action": "Medium shot under the great oak in the greenwood in afternoon light: King Richard, still in the black friar's habit with the cowl thrown back on his shoulders, golden hair and beard bare, no crown, stands on the right and smiles down at Robin Hood kneeling on the grass on the left, and says warmly: \"Thy danger is past, for hereby I give thee and all thy band free pardon.\" Robin looks up at him, overjoyed.",
+          "cut": true,
+          "dialogue": "Thy danger is past, for hereby I give thee and all thy band free pardon.",
+          "speakers": [
+            "king_richard"
+          ],
+          "plates": [
+            "greenwood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "The last arrow",
+      "location": null,
+      "montage": false,
+      "shots": [
+        {
+          "id": "s13_01",
+          "duration": 10,
+          "in_frame": [
+            "robin_earl"
+          ],
+          "action": "Wide shot: under a grey sky, an army with banners marches away from the camera across a plain; at its head rides Robin Hood as the Earl of Huntingdon, in a green velvet surcoat over mail.",
+          "cut": true,
+          "narration": "The King pardoned them all, and made Robin an earl. Robin left the forest, and followed the King to war in foreign lands."
+        },
+        {
+          "id": "s13_02",
+          "duration": 12,
+          "in_frame": [
+            "robin_old",
+            "little_john_old"
+          ],
+          "action": "Wide shot under the great oak in the greenwood, years later, soft afternoon light, one continuous shot, no cuts: old Robin Hood stands on the right, lowering his old bugle horn from his lips. From the thicket on the left the old grey-bearded Little John bursts out, twigs falling about him, runs to Robin and drops to his knees at Robin's feet, clasping Robin's hands.",
+          "cut": true,
+          "narration": "Many years later Robin came home, old and tired, and blew his horn under the great oak. Little John, now grey, heard it and came running.",
+          "plates": [
+            "greenwood"
+          ]
+        },
+        {
+          "id": "s13_03",
+          "duration": 8,
+          "in_frame": [
+            "robin_old"
+          ],
+          "action": "Medium close-up, new angle: old Robin Hood, tears in his eyes, looks around the greenwood and says: \"Now, I swear that never again will I leave these dear woodlands. I have been away from them and from you too long.\"",
+          "cut": true,
+          "dialogue": "Now, I swear that never again will I leave these dear woodlands. I have been away from them and from you too long.",
+          "speakers": [
+            "robin"
+          ]
+        },
+        {
+          "id": "s13_04",
+          "duration": 10,
+          "in_frame": [
+            "robin_old",
+            "prioress"
+          ],
+          "action": "Medium shot: the thin prioress in black leads old Robin Hood, pale and feverish, up a winding stone stair inside a high round tower, glancing back at him coldly.",
+          "cut": true,
+          "narration": "Robin fell ill, and went to his cousin, the Prioress of Kirklees, to be healed. But she betrayed him, and he grew weaker and weaker."
+        },
+        {
+          "id": "s13_05",
+          "duration": 13,
+          "in_frame": [
+            "robin_old",
+            "little_john_old"
+          ],
+          "action": "Medium shot in the small round stone tower room at sunset, red light through an unglazed stone casement open to the sky, bare grey stone walls with nothing hanging on them: old Robin Hood, white and weak, sits up on the narrow bed held in the arms of old grey-bearded Little John, his bow in his hands, and says softly: \"Little John, mine own dear friend, and him I love better than all others in the world, mark, I prythee, where this arrow lodges, and there let my grave be digged.\"",
+          "cut": true,
+          "dialogue": "Little John, mine own dear friend, and him I love better than all others in the world, mark, I prythee, where this arrow lodges, and there let my grave be digged.",
+          "speakers": [
+            "robin"
+          ],
+          "plates": [
+            "kirklees"
+          ]
+        },
+        {
+          "id": "s13_06",
+          "duration": 7,
+          "in_frame": [
+            "robin_old",
+            "little_john_old"
+          ],
+          "action": "Medium shot from behind them in the small round stone tower room at sunset, one continuous shot, no cuts: old Robin Hood, too weak to stand, sits up on the narrow bed right under the unglazed stone casement, open to the red sunset sky over the forest. Old grey-bearded Little John kneels on the bed behind him and holds him up with both arms around his chest; Little John's hands are empty and he never holds a bow. Robin raises the only bow in the room, draws the single arrow to his ear and looses it out through the casement toward the distant trees, then sinks back against Little John. There is exactly one bow and one arrow in the shot.",
+          "cut": true,
+          "narration": "With the last of his strength, Robin shot one final arrow from the window."
+        },
+        {
+          "id": "s13_07",
+          "duration": 11,
+          "in_frame": [
+            "grave"
+          ],
+          "action": "Wide shot at dawn: a single green grave mound beneath a great oak at the edge of the forest, an arrow standing upright in the grass at its head, mist drifting, birds singing. Very slow push-in.",
+          "cut": true,
+          "narration": "Little John buried him where it fell. And so ended the life of Robin Hood, the outlaw of Sherwood, who took from the rich and gave to the poor."
+        }
+      ]
+    }
+  ]
+}

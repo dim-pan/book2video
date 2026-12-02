@@ -1,0 +1,307 @@
+{
+  "era": "Medieval England in the reign of King Henry II, late 12th century, as Howard Pyle pictured it in his own 1883 illustrations: hand-woven wool and linen in earthy dyes, leather belts and soft leather shoes, hoods with short capes, simple tunics and hose for common men, velvet, silk, fur and gold chains for the rich, timber and grey stone buildings, oak forests. Not Tudor or Renaissance costume, no plate armour, no feathered caps, no cartoon or animal characters, nothing from any film or animated adaptation.",
+  "style": "Photoreal live-action historical film, 35mm anamorphic lens, natural motivated light, rich deep greens, russets and golds, fine film grain, cinematic depth of field.",
+  "ref_backdrop": "Plain mid-grey seamless studio backdrop, soft even key light, no props in the background, sharp focus, photoreal, full colour.",
+  "characters": [
+    {
+      "id": "robin",
+      "name": "Robin Hood",
+      "tag": "a lean athletic English yeoman about 28 with a short golden-yellow beard, all in Lincoln green with a green hood",
+      "look": "English man about 28 years old, tall, lean and athletic, open cheerful sun-browned face, bright blue eyes with laugh lines, wavy golden-blond hair to the jaw and a short neat golden-yellow beard. Wears a fitted Lincoln-green wool jerkin to mid-thigh, a Lincoln-green hood with a short shoulder cape pushed back, darker green wool hose, a wide brown leather belt with a small curved cow-horn bugle hanging from it, soft brown leather ankle boots. Holds a plain straight six-foot oak quarterstaff upright in one hand.",
+      "voice": {
+        "voice": "Daniel",
+        "sample": "Give me thy hand. I must needs own thou art a brave and a sturdy soul, and withal a good stout fellow.",
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "robin_disguised",
+      "name": "the tattered stranger in scarlet",
+      "derived_from": "robin",
+      "change": "disguised as a tattered beggar archer: his beard and hair dyed dark brown, a black cloth patch tied over his right eye, face a little grimy, the same open face underneath",
+      "tag": "a lean archer in tattered faded scarlet rags with a black patch over his right eye and a dark brown beard",
+      "look": "Wears a ragged, torn, faded scarlet wool tunic and a frayed scarlet hood, a bright yellow cloth patch sewn under the left arm, patched brown hose, worn-out leather shoes, a rope belt with a leather quiver of grey-feathered arrows at the hip. Holds a tall plain yew longbow. No quarterstaff, no green clothing."
+    },
+    {
+      "id": "little_john",
+      "name": "Little John",
+      "tag": "a towering, enormously broad giant of a man about 30 with a shaggy dark-brown beard, in a russet-brown leather jerkin",
+      "look": "English man about 30 years old, a giant seven feet tall, enormously broad shoulders and thick arms, barrel chest, ruddy good-humoured weathered face, shaggy dark-brown hair to the shoulders and a full bushy dark-brown beard. Wears a sleeveless russet-brown leather jerkin over a coarse undyed linen shirt with rolled sleeves, a wide black leather belt, grey wool hose cross-gartered with thongs, heavy brown leather boots. Holds a plain knotted blackthorn quarterstaff, dark and taller than a man.",
+      "voice": {
+        "voice": "Brian",
+        "sample": "Ay, marry, that will I abide thy coming, and joyously too.",
+        "stability": 0.45
+      }
+    },
+    {
+      "id": "sheriff",
+      "name": "the Sheriff of Nottingham",
+      "tag": "a thin sharp-faced nobleman about 50 in a purple velvet robe trimmed with white ermine, purple velvet cap and heavy gold chain",
+      "look": "English nobleman about 50 years old, thin and narrow-shouldered, pale sharp face with a long nose, hooded suspicious grey eyes, thin lips, a short clipped iron-grey beard, grey hair under a soft round purple velvet cap. Wears a long rich purple velvet robe trimmed all about with white ermine fur, under it a sea-green silk jerkin, black velvet shoes with long pointed toes, a heavy golden chain around his neck and a great red carbuncle jewel set in red gold at his collar, gold rings on his fingers. Holds nothing.",
+      "voice": {
+        "voice": "Callum",
+        "sample": "Here, good fellow, take thou the prize, and well and fairly hast thou won it. What may be thy name, and whence comest thou?",
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "gilbert",
+      "name": "Gilbert o' the Red Cap",
+      "tag": "a stocky black-bearded archer about 45 in a bright red cap and a buff leather jerkin",
+      "look": "English man about 45 years old, stocky and square, weathered serious face, a thick black beard with grey threads, black hair. Wears a bright red rounded felt cap, a buff tan leather jerkin over a dark blue wool tunic, a leather bracer on his left forearm, dark brown hose and boots. Holds a tall yew longbow, a quiver of white goose-feathered arrows on his back."
+    },
+    {
+      "id": "young_robin",
+      "name": "young Robin",
+      "derived_from": "robin",
+      "change": "ten years younger, a youth of eighteen: smooth-cheeked with only a faint golden down on his jaw, no beard, slimmer, eager bright face",
+      "tag": "a slim fair-haired youth of eighteen, beardless, in a sleeveless russet-brown jerkin over an undyed shirt",
+      "look": "Wears a sleeveless russet-brown wool jerkin over an undyed linen shirt, brown hose, soft leather boots, a leather quiver of grey-feathered arrows at his back. Holds a plain yew longbow. No green clothing, no hood, no staff.",
+      "voice": {
+        "voice": "Daniel",
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "robin_butcher",
+      "name": "Robin dressed as a butcher",
+      "derived_from": "robin",
+      "change": "dressed as a young butcher: same face and golden beard",
+      "tag": "Robin Hood dressed as a butcher in a long white linen apron over a plain brown tunic, a cleaver at his belt",
+      "look": "A long clean white linen butcher's apron over a plain brown wool tunic, sleeves rolled up, a cleaver and a steel hanging from his belt, a flat brown cloth cap. No green clothing, no bow."
+    },
+    {
+      "id": "robin_minstrel",
+      "name": "Robin dressed as a minstrel",
+      "derived_from": "robin",
+      "change": "dressed as a strolling minstrel: same face and golden beard",
+      "tag": "Robin Hood as a strolling minstrel in a gay coat fluttering with red and yellow ribbons, a harp slung on his back",
+      "look": "A gay knee-length coat of red and yellow cloth hung all over with fluttering red and yellow ribbons and tags, a small wooden harp slung across his back, yellow hose."
+    },
+    {
+      "id": "robin_old",
+      "name": "old Robin Hood",
+      "derived_from": "robin",
+      "change": "aged to an old man of about 65: deeply lined, gaunt, weathered face with sunken cheeks and crow's feet, hair and short beard mostly silver-grey with only a trace of gold, slightly stooped shoulders; the same blue eyes and the same nose and bone structure",
+      "tag": "Robin Hood grown old, about 60, grey-streaked golden hair and short grey beard, in a worn Lincoln-green jerkin and hood",
+      "look": "A worn faded Lincoln-green jerkin and hood, an old curved cow-horn bugle slung over his shoulder, brown hose and boots. Holds nothing."
+    },
+    {
+      "id": "robin_earl",
+      "name": "Robert, Earl of Huntingdon",
+      "derived_from": "robin",
+      "change": "ten years older, about 38, as an earl: the same face and golden beard",
+      "tag": "Robin Hood as the Earl of Huntingdon in a dark green velvet surcoat over chain mail, a gold chain on his shoulders",
+      "look": "A dark green velvet surcoat embroidered with a small gold device, worn over a shirt of steel chain mail, a gold chain across his shoulders, a sword at his belt, tall riding boots."
+    },
+    {
+      "id": "little_john_scarlet",
+      "name": "Little John in scarlet",
+      "derived_from": "little_john",
+      "change": "dressed all in scarlet: same giant build, face and shaggy beard",
+      "tag": "Little John all in scarlet: scarlet jerkin, hose and cowled cap with a scarlet feather",
+      "look": "All scarlet were his hose and jerkin, and scarlet was his cowled cap with a scarlet feather stuck in the side of it; a stout yew bow slung over his shoulders, a quiver of arrows across his back."
+    },
+    {
+      "id": "little_john_friar",
+      "name": "Little John as a Gray Friar",
+      "derived_from": "little_john",
+      "change": "dressed as a barefoot Gray Friar: same giant build, face and shaggy beard",
+      "tag": "Little John as a giant barefoot Gray Friar in a grey robe far too short for him, bare shins showing",
+      "look": "A coarse grey friar's robe with a hood, a palm too short so his hairy bare shins and bare feet show, a knotted rope belt, a string of wooden beads. Carries a basket of eggs."
+    },
+    {
+      "id": "friar_tuck",
+      "name": "Friar Tuck",
+      "tag": "a stout brawny friar about 40 with a tonsured round head, curly black fringe and short curly black beard, in a brown robe",
+      "look": "English man about 40, stout and brawny with a great barrel body and thick neck, head as round as a ball with the crown shorn smooth and a mat of close-clipped curly black hair low on his forehead, cheeks red and shining as a winter crab, a close curly black beard, small merry twinkling eyes. Wears a loose brown wool friar's robe with a cowl, girded with a rope, a string of wooden beads. Holds nothing.",
+      "voice": {
+        "voice": "Bill",
+        "stability": 0.45,
+        "sample": "Friend, the river is free to all. Did not the holy Saint Christopher ever carry the stranger across the river?"
+      }
+    },
+    {
+      "id": "will_stutely",
+      "name": "Will Stutely",
+      "tag": "a wiry merry yeoman about 30 with a short red-brown beard and a crooked grin, in Lincoln green",
+      "look": "English man about 30, wiry and quick, foxy merry face, a short red-brown beard and cropped red-brown hair, crooked grin. Wears a Lincoln-green jerkin and hood, brown hose, boots. Holds nothing."
+    },
+    {
+      "id": "will_stutely_friar",
+      "name": "Will Stutely disguised as a friar",
+      "derived_from": "will_stutely",
+      "change": "disguised as a friar: same face",
+      "tag": "Will Stutely in a brown friar's gown with the cowl drawn over his face",
+      "look": "A long brown friar's gown with the cowl drawn up, hands folded; underneath at the hem a glimpse of Lincoln-green hose."
+    },
+    {
+      "id": "tinker",
+      "name": "Wat o' the Crabstaff the Tinker",
+      "tag": "a burly loud tinker about 40 with a bristling black beard, a leather apron and a bag and hammer on his back",
+      "look": "English man about 40, burly and loud, a bristling black beard, broad red face. Wears a patched leather apron over a dun wool tunic, a leather bag and a tinker's hammer slung on his back. Holds a stout knotted crabstaff cudgel as thick as his wrist."
+    },
+    {
+      "id": "arthur_a_bland",
+      "name": "Arthur a Bland the Tanner",
+      "tag": "a broad stocky tanner about 35 with a brown beard, in a stiff cowhide cap and a leather apron",
+      "look": "English man about 35, broad and stocky, weathered face, a full brown beard. Wears a stiff rounded cowhide cap, a stained brown leather apron over a grey wool tunic, leather leggings. Holds a long oak quarterstaff."
+    },
+    {
+      "id": "will_scarlet",
+      "name": "Will Scarlet",
+      "tag": "a tall handsome young dandy about 22 with long curled chestnut hair, all in scarlet silk",
+      "look": "English man about 22, tall and handsome with broad shoulders, clean-shaven, long curled chestnut hair to the shoulders. Wears a doublet and hose of fine scarlet silk, a scarlet cap with a curling feather, a short silk cloak, soft red leather shoes, a sword at his side. Holds a red rose."
+    },
+    {
+      "id": "midge",
+      "name": "Midge the Miller's son",
+      "tag": "a short sturdy young miller about 20 dusted white with flour, a great sack of meal on his back",
+      "look": "English man about 20, short and very sturdy with thick arms, round cheerful clean-shaven face, cropped hair. His plain undyed tunic, hose, cap and face are all dusted white with flour. Carries a great sack of meal on his back and a stout staff."
+    },
+    {
+      "id": "allan_a_dale",
+      "name": "Allan a Dale",
+      "tag": "a slender youth about 20 with long golden-brown hair, clean-shaven, in a blue tunic, with a harp",
+      "look": "English man about 20, slender and graceful, clean-shaven gentle face, long wavy golden-brown hair. Wears a sky-blue wool tunic with a silver-embroidered collar, grey hose, soft boots. Holds a small harp of polished wood inlaid with gold and silver."
+    },
+    {
+      "id": "ellen",
+      "name": "fair Ellen",
+      "tag": "a slender pale young bride about 20 with long fair hair, in a white gown and a wreath of flowers",
+      "look": "English woman about 20, slender, pale and lovely, long fair hair loose down her back. Wears a long white wool wedding gown with a girdle of silver, a wreath of white flowers on her head."
+    },
+    {
+      "id": "sir_richard",
+      "name": "Sir Richard of the Lea",
+      "tag": "a tall sorrowful knight about 50 with a grey forked beard, in a plain long robe of grey serge",
+      "look": "English nobleman about 50, tall, lean and grave, a long careworn face, a grey forked beard and grey hair. Wears a plain long robe of grey serge belted with leather, a long sword at his side, plain riding boots. Holds nothing."
+    },
+    {
+      "id": "guy_of_gisbourne",
+      "name": "Guy of Gisbourne",
+      "tag": "a fierce gaunt man clad from head to foot in a hairy brown horse's hide",
+      "look": "English man about 40, gaunt and fierce, hard narrow face, black stubble. Clad from his head to his feet in a horse's hide dressed with the hair upon it, the horse's ears standing up on the hood over his head. A longbow and a sword."
+    },
+    {
+      "id": "king_richard",
+      "name": "King Richard",
+      "tag": "a towering kingly man about 35 with golden hair and beard and sky-blue eyes, a broad heavy gold chain on his chest",
+      "look": "English king about 35, a head taller than other men and very broad, a noble open face, hair and short beard like threads of gold, eyes blue as the summer sky. Clad in a rich but simple surcoat of crimson wool embroidered with three golden lions, over chain mail, a broad heavy gold chain about his neck, a plain gold circlet on his head, a long sword at his side.",
+      "voice": {
+        "voice": "Adam",
+        "stability": 0.5,
+        "sample": "I would freely give a hundred pounds to meet this roguish fellow, Robin Hood."
+      }
+    },
+    {
+      "id": "king_richard_friar",
+      "name": "King Richard disguised as a Black Friar",
+      "derived_from": "king_richard",
+      "change": "disguised as a Black Friar: same face and golden beard, half hidden by the cowl",
+      "tag": "a towering Black Friar in a black habit with the cowl drawn up, a golden beard just visible",
+      "look": "A long black friar's habit of rough wool with the deep cowl drawn up over his head shadowing his face, a golden beard just visible beneath, a black rope girdle. No crown, no chain visible."
+    },
+    {
+      "id": "prioress",
+      "name": "the Prioress of Kirklees",
+      "tag": "a thin pale prioress about 50 in a black habit and white wimple, with cold eyes",
+      "look": "English woman about 50, thin, pale, sharp-featured, cold watchful grey eyes. Wears a black Benedictine nun's habit, a white wimple and a black veil, a silver cross on her breast. Holds a ring of keys."
+    },
+    {
+      "id": "robin_stained",
+      "name": "Robin Hood with his hair and beard still stained brown",
+      "derived_from": "robin",
+      "change": "his hair and short beard dyed dark walnut brown instead of golden, a faint pale mark around his right eye where a patch was; the same face",
+      "tag": "Robin Hood in Lincoln green but with his hair and beard dyed dark walnut brown",
+      "look": "Wears a fitted Lincoln-green wool jerkin, a Lincoln-green hood pushed back, darker green hose, a brown leather belt with a cow-horn bugle, brown boots. Holds a golden arrow."
+    },
+    {
+      "id": "little_john_old",
+      "name": "old Little John",
+      "derived_from": "little_john",
+      "change": "thirty years older, about 60: still a giant, his shaggy hair and bushy beard now iron-grey, deep lines in his weathered face",
+      "tag": "Little John grown old, a grey-bearded giant about 60 in a russet leather jerkin",
+      "look": "A worn russet-brown leather jerkin over a coarse linen shirt, grey hose, heavy boots. Holds nothing."
+    },
+    {
+      "id": "sir_stephen",
+      "name": "old Sir Stephen of Trent",
+      "tag": "a rich old knight about 70, white-bearded and stooped, in a fur-trimmed crimson robe",
+      "look": "English nobleman about 70, stooped and thin, a long sour face, a long white beard. Wears a long crimson velvet robe trimmed with grey fur, a gold chain, a black velvet cap. Holds nothing."
+    }
+  ],
+  "extras": [
+    {
+      "id": "townsfolk",
+      "name": "Nottingham townsfolk at the fair",
+      "tag": "plain homespun wool in grey, dun, oatmeal and faded blue, linen coifs and plain hoods, varied ordinary faces",
+      "look": "plain homespun wool tunics and gowns in grey, dun, oatmeal and faded blue, linen coifs and kerchiefs for the women, plain undyed hoods for the men, no green and no scarlet clothing, no beards dyed gold, ordinary varied faces, cheerful"
+    },
+    {
+      "id": "foresters",
+      "name": "the King's foresters",
+      "tag": "burly men in faded grass-green tunics with leather jerkins, drinking from horns",
+      "look": "rough burly men in faded grass-green wool tunics under brown leather jerkins, brown hose, a hunting knife at the belt, some bearded, drinking ale from horns"
+    },
+    {
+      "id": "merry_men",
+      "name": "Robin Hood's merry men",
+      "tag": "varied yeomen all in Lincoln green with hoods, bows and quivers",
+      "look": "varied English yeomen of all ages and builds, all in Lincoln-green wool jerkins and hoods, brown hose, longbows and quivers of arrows, cheerful weathered faces; none with a golden beard, none a giant"
+    },
+    {
+      "id": "men_at_arms",
+      "name": "the Sheriff's men-at-arms",
+      "tag": "men-at-arms in chain mail and steel helmets with spears",
+      "look": "men-at-arms in grey steel chain-mail hauberks, plain round steel helmets with nose guards, blue-and-white surcoats, spears and kite shields"
+    },
+    {
+      "id": "black_friars",
+      "name": "the King's companions disguised as Black Friars",
+      "tag": "tall men in black friars' habits with cowls drawn up",
+      "look": "tall strong men in long black friars' habits of rough wool, deep cowls drawn up over their heads, black rope girdles, riding boots showing beneath"
+    }
+  ],
+  "locations": [
+    {
+      "id": "log_bridge",
+      "name": "the log bridge over the brook in Sherwood",
+      "look": "A broad, shallow, clear pebbly brook running through an old English oak forest in early summer, spanned by a narrow bridge made of a single long felled tree log with the bark still on, no handrail, about a man's height above the water, ferns and green bracken on both banks, dappled sunlight through the leaves. Empty of people."
+    },
+    {
+      "id": "nottingham_range",
+      "name": "the shooting range on the meadow before Nottingham Town",
+      "look": "A broad green meadow on a bright summer morning beneath a high medieval grey stone town wall with battlements and an old square grey stone tower of the 12th century; no houses, no chimneys, no later buildings in view. At the far end a round woven-straw archery butt on a wooden stand, its face painted plain white with one black ring and a small gold centre (not a modern multicoloured archery target). Near it a raised wooden seat bedecked with ribbons, scarfs and garlands of flowers. A tent of striped canvas with many-coloured flags and streamers, rows of plain tiered wooden benches, a low rough wooden railing along the other side. Empty of people."
+    },
+    {
+      "id": "greenwood",
+      "name": "the greenwood tree, the outlaws' camp in Sherwood",
+      "look": "A wide sunny glade deep in an ancient English oak forest with a single huge spreading oak tree at its centre, a seat of green moss among its roots, rough huts of bark and branches around the edge, couches of rushes covered with deer skins, a cooking fire with a spit. Empty of people."
+    },
+    {
+      "id": "friar_ford",
+      "name": "the ford at Fountain Dale",
+      "look": "A wide, glassy, lily-padded stream flowing slowly between green banks, shallow pebbly ford crossing it, a great old willow tree leaning over the near bank with soft ferns at its foot, oak forest on the far bank, summer afternoon light. Empty of people."
+    },
+    {
+      "id": "guild_hall",
+      "name": "the Guild Hall at Nottingham",
+      "look": "A great medieval timbered hall with a high hammer-beam roof, long trestle tables covered with white cloths laden with roast meats, bread and pewter flagons, a raised table at one end under a canopy, torches and candles burning. Empty of people."
+    },
+    {
+      "id": "kirklees",
+      "name": "the tower room at Kirklees",
+      "look": "A small round stone room at the top of a high tower: grey stone walls, a narrow bed with a rough blanket, a single tall open casement window looking out over green forest and a red sunset sky. Empty of people."
+    },
+    {
+      "id": "grave",
+      "name": "Robin Hood's grave at the forest edge",
+      "look": "A single long green grass grave mound beneath a great old oak at the edge of a forest at dawn, a low meadow beyond, morning mist drifting, soft gold light. No people, no headstone, no cross."
+    }
+  ],
+  "narrator": {
+    "voice": "George",
+    "stability": 0.6
+  }
+}

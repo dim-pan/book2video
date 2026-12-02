@@ -1,0 +1,17 @@
+{
+  "title": "Robin Hood",
+  "author": "Howard Pyle",
+  "mode": "summary",
+  "resolution": "480P",
+  "budget_usd": 200.0,
+  "source": {
+    "gutenberg_id": 964,
+    "file": null
+  },
+  "style": "photoreal",
+  "runtime_min": 10,
+  "narrator": {
+    "voice": "George",
+    "stability": 0.6
+  }
+}
