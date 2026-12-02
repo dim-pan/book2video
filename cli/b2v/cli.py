@@ -106,7 +106,8 @@ def cmd_frames(a):
 
 def cmd_cut(a):
     p = Project.find(a.project)
-    _out(cut.run(p, a.name, burn=not a.no_captions, hyperframes=a.hyperframes, render=a.render))
+    _out(cut.run(p, a.name, burn=not a.no_captions, hyperframes=a.hyperframes, render=a.render,
+                    animatic=a.animatic, cards=not a.no_cards))
 
 
 def cmd_status(a):
@@ -172,6 +173,8 @@ def main(argv=None):
     s.add_argument("--name", default="film")
     s.add_argument("--no-captions", action="store_true")
     s.add_argument("--hyperframes", action="store_true", help="also write an editable HyperFrames edit to out/hyperframes/")
+    s.add_argument("--no-cards", action="store_true", help="no scene-title card over each scene's first shot")
+    s.add_argument("--animatic", action="store_true", help="stand a labelled still in for every shot not shot yet")
     s.add_argument("--render", action="store_true", help="render the HyperFrames edit (needs Node 22+)")
     s.set_defaults(fn=cmd_cut)
 
