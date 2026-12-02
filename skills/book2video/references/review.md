@@ -33,6 +33,7 @@ be there). Screenshot more moments with `--at` whenever something looks off. Che
 
 - **Light and place**: the time of day and setting match the shot before (a night scene stays night, an
   interior stays inside).
+- **Sides and crossings**: anyone crossing water, a wall or a bridge ends up on the other side, on the path, not in the water.
 - **The right mouth**: in dialogue shots, the person moving their lips is the one the line belongs to.
 - **Invented speech under narration**: transcribe narrated and silent shots too; bury chatter with `clip_volume`.
 

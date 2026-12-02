@@ -31,6 +31,14 @@ that one frame shows, and nothing else:
 - When a shot's point is one action (a stag falls, a cat lifts the hem, a cowl comes off), say "one continuous
   shot, no cuts" and say how it ends ("falls onto its side and lies still"). The model's own cuts drop people,
   duplicate them and skip the payoff.
+- For crossings and climbs (a log bridge, a ford, a wall), put the camera at one end or on one side of the
+  thing and say which side each person starts and ends on ("comes over from the far side and lands on our
+  side"). Tested: "walks toward a log over a brook" had Robin wading down the stream bed; a side-on view laid
+  the log along the bank; "the camera low at the near end of the log, which runs straight away from us across
+  the water" worked. A wall climb with no sides named went up and back down the same face.
+- When one person does the action, say what everyone else's hands do ("Little John holds him up, his hands
+  empty") and how many props there are ("exactly one bow and one arrow"). Otherwise, after an internal cut, the
+  people beside the hero copy the action: Little John drew a second bow at Robin's last shot.
 - The speaker faces the camera; whoever's face we see may get the line. Tested: a jeer from a forester sitting
   with his back to us came out of Robin's mouth, the only face in frame. Shoot the speaker from the front (Robin
   as a blurred shoulder, back to us) and add "Only <speaker> speaks".
